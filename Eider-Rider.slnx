@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="Eider-Rider.Api/Eider-Rider.Api.csproj" />
+  <Project Path="Eider-Rider.Core.Auth/Eider-Rider.Core.Auth.csproj" />
+  <Project Path="Eider-Rider.Core.Common/Eider-Rider.Core.Common.csproj" />
+  <Project Path="Eider-Rider.Core/Eider-Rider.Core.csproj" />
+  <Project Path="Eider-Rider.Persistence/Eider-Rider.Persistence.csproj" />
+</Solution>

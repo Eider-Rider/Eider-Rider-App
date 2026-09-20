@@ -1,0 +1,19 @@
+﻿services:
+  eider-rider.api:
+    image: eider-rider.api
+    build:
+      context: .
+      dockerfile: Eider-Rider.Api/Dockerfile
+
+  eider-rider.core:
+    image: eider-rider.core
+    build:
+      context: .
+      dockerfile: Eider-Rider.Core/Dockerfile
+
+  eider-rider.common:
+    image: eider-rider.common
+    build:
+      context: .
+      dockerfile: Eider-Rider.Common/Dockerfile
+
