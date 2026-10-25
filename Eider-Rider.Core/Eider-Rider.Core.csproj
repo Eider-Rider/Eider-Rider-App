@@ -7,4 +7,20 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="DispatchR.Mediator" Version="2.3.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Reference Include="Microsoft.Extensions.Configuration.Abstractions">
+        <HintPath>..\..\..\..\..\.nuget\packages\microsoft.extensions.configuration.abstractions\10.0.12\lib\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Eider-Rider.Core.Auth\Eider-Rider.Core.Auth.csproj" />
+      <ProjectReference Include="..\Eider-Rider.Core.Common\Eider-Rider.Core.Common.csproj" />
+      <ProjectReference Include="..\Eider-Rider.Persistence\Eider-Rider.Persistence.csproj" />
+    </ItemGroup>
+
 </Project>

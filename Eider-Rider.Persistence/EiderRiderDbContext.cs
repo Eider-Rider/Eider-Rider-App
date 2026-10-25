@@ -1,3 +1,5 @@
+using Eider_Rider.Persistence.Domain.Reservations;
+using Eider_Rider.Persistence.Domain.Routes;
 using Eider_Rider.Persistence.Domain.Users;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.AspNetCore.Identity;
@@ -15,6 +17,10 @@ public class EiderRiderDbContext : IdentityDbContext<UserEntity, RoleEntity, Gui
     public EiderRiderDbContext(DbContextOptions<EiderRiderDbContext> options) : base(options)
     {
     }
+    
+    public virtual DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
+    public virtual DbSet<RouteEntity> Routes => Set<RouteEntity>();
+    public virtual DbSet<ReservationEntity> Reservations => Set<ReservationEntity>();
     
     protected override void OnModelCreating(ModelBuilder builder)
     {

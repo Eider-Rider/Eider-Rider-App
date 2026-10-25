@@ -15,10 +15,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Enums\" />
-      <Folder Include="Interceptors\" />
       <Folder Include="Migrations\" />
-      <Folder Include="Seeding\" />
     </ItemGroup>
 
 </Project>

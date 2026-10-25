@@ -9,13 +9,20 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="DispatchR.Mediator" Version="2.3.1" />
+        <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.13" />
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12"/>
+        <PackageReference Include="Scalar.AspNetCore" Version="2.18.3" />
     </ItemGroup>
 
     <ItemGroup>
       <Content Include="..\.dockerignore">
         <Link>.dockerignore</Link>
       </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Eider-Rider.Core\Eider-Rider.Core.csproj" />
     </ItemGroup>
 
 </Project>
