@@ -1,4 +1,4 @@
-namespace Eider_Rider.Core.Common.Interfaces;
+namespace Eider_Rider.Core.Common.Abstractions;
 
 public interface IEiderRiderOptions
 {

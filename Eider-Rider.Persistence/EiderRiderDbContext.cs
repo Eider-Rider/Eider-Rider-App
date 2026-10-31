@@ -1,3 +1,4 @@
+using Eider_Rider.Persistence.Domain.Cars;
 using Eider_Rider.Persistence.Domain.Reservations;
 using Eider_Rider.Persistence.Domain.Routes;
 using Eider_Rider.Persistence.Domain.Users;
@@ -21,6 +22,7 @@ public class EiderRiderDbContext : IdentityDbContext<UserEntity, RoleEntity, Gui
     public virtual DbSet<RefreshTokenEntity> RefreshTokens => Set<RefreshTokenEntity>();
     public virtual DbSet<RouteEntity> Routes => Set<RouteEntity>();
     public virtual DbSet<ReservationEntity> Reservations => Set<ReservationEntity>();
+    public virtual DbSet<CarEntity> Cars => Set<CarEntity>();
     
     protected override void OnModelCreating(ModelBuilder builder)
     {

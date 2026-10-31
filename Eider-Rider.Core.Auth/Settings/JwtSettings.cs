@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using Eider_Rider.Core.Common.Interfaces;
+using Eider_Rider.Core.Common.Abstractions;
 
 namespace Eider_Rider.Core.Auth.Settings;
 
@@ -16,5 +16,5 @@ public class JwtSettings : IEiderRiderOptions
     [Required]
     public required int ExpirationMinutes { get; init; }
     [Required]
-    public required string RefreshTokenExpiresInDays { get; init; }
+    public required int RefreshTokenExpiresInDays { get; init; }
 }
