@@ -11,7 +11,7 @@ public class CarEntity : EntityBase
     // Make and model:
     public required string Name { get; set; }
     public required int Seats { get; init; }
-    public required decimal FuelConsumption { get; set; }
+    public required decimal FuelConsumption { get; init; }
     public required string RegistrationNumber { get; init; }
     public required Guid UserId { get; init; }
     public UserEntity User { get; init; }
@@ -21,6 +21,8 @@ internal class CarEntityConfiguration : IEntityTypeConfiguration<CarEntity>
 {
     public void Configure(EntityTypeBuilder<CarEntity> builder)
     {
+        builder.HasKey(x => x.Id);
+        
         builder.HasOne(x => x.User)
             .WithOne(x => x.Car)
             .HasForeignKey<CarEntity>(x => x.UserId);

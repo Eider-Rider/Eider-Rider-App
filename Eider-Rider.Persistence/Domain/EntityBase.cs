@@ -12,9 +12,9 @@ public class EntityBase
     public UserEntity CreatedBy { get; set; }
 }
 
-internal class EntityBaseConfiguration : IEntityTypeConfiguration<EntityBase>
+internal class EntityBaseConfiguration : IEntityTypeConfiguration<UserEntity>
 {
-    public void Configure(EntityTypeBuilder<EntityBase> builder)
+    public void Configure(EntityTypeBuilder<UserEntity> builder)
     {
         builder.UseTpcMappingStrategy();
     }

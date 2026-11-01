@@ -8,6 +8,7 @@ using Eider_Rider.Persistence;
 using Eider_Rider.Persistence.Domain.Users;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.Extensions.Options;
 
 namespace Eider_Rider.Core.Auth.Services;
 
@@ -16,9 +17,9 @@ public class TokenService : ITokenService
     private readonly JwtSettings _jwtSettings;
     private readonly EiderRiderDbContext _dbContext;
     
-    public TokenService(JwtSettings jwtSettings, EiderRiderDbContext dbContext)
+    public TokenService(IOptions<JwtSettings> jwtSettings, EiderRiderDbContext dbContext)
     {
-        _jwtSettings = jwtSettings;
+        _jwtSettings = jwtSettings.Value;
         _dbContext = dbContext;
     }
     

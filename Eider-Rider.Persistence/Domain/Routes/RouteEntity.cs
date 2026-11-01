@@ -24,6 +24,8 @@ internal class RouteEntityConfiguration : IEntityTypeConfiguration<RouteEntity>
 {
     public void Configure(EntityTypeBuilder<RouteEntity> builder)
     {
+        builder.HasKey(x => x.Id);
+        
         builder.HasOne(x => x.Driver)
             .WithMany(x => x.Routes)
             .HasForeignKey(x => x.DriverId)

@@ -12,18 +12,20 @@ public class ReservationEntity : EntityBase
 {
     public Guid Id { get; init; }
     public required Guid RouteId { get; init; }
-    public RouteEntity Route { get; set; }
+    public RouteEntity Route { get; init; }
     public required Guid PassengerId { get; init; }
-    public UserEntity Passenger { get; set; }
+    public UserEntity Passenger { get; init; }
     public required ReservationStatus Status { get; set; }
-    public required Point PickupPoint { get; init; }
-    public required Point DropOffPoint { get; init; }
+    public required Point PickupPoint { get; set; }
+    public required Point DropOffPoint { get; set; }
 }
 
 internal class ReservetionEntityConfiguration : IEntityTypeConfiguration<ReservationEntity>
 {
     public void Configure(EntityTypeBuilder<ReservationEntity> builder)
     {
+        builder.HasKey(x => x.Id);
+        
         builder
             .HasOne(x => x.Route)
             .WithMany(x => x.Reservations)

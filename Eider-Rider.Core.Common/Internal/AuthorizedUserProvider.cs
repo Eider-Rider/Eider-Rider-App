@@ -6,9 +6,9 @@ namespace Eider_Rider.Core.Common.Internal;
 
 public class AuthorizedUserProvider : IAuthorizedUserProvider
 {
-    private readonly HttpContextAccessor _httpContextAccessor;
+    private readonly IHttpContextAccessor _httpContextAccessor;
 
-    public AuthorizedUserProvider(HttpContextAccessor httpContextAccessor)
+    public AuthorizedUserProvider(IHttpContextAccessor httpContextAccessor)
     {
         _httpContextAccessor = httpContextAccessor;
     }
