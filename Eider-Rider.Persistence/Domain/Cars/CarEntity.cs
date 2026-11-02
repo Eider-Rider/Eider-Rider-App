@@ -13,8 +13,8 @@ public class CarEntity : EntityBase
     public required int Seats { get; init; }
     public required decimal FuelConsumption { get; init; }
     public required string RegistrationNumber { get; init; }
-    public required Guid UserId { get; init; }
-    public UserEntity User { get; init; }
+    public required Guid DriverId { get; init; }
+    public UserEntity Driver { get; init; }
 }
 
 internal class CarEntityConfiguration : IEntityTypeConfiguration<CarEntity>
@@ -23,8 +23,8 @@ internal class CarEntityConfiguration : IEntityTypeConfiguration<CarEntity>
     {
         builder.HasKey(x => x.Id);
         
-        builder.HasOne(x => x.User)
+        builder.HasOne(x => x.Driver)
             .WithOne(x => x.Car)
-            .HasForeignKey<CarEntity>(x => x.UserId);
+            .HasForeignKey<CarEntity>(x => x.DriverId);
     }
 }

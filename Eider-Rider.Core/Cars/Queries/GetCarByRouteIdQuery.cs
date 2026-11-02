@@ -23,7 +23,7 @@ internal sealed class GetCarByRouteIdQueryHandler : IRequestHandler<GetCarByRout
     public async Task<CarDto> Handle(GetCarByRouteIdQuery request, CancellationToken ct)
     {
         var car = await _dbContext.Cars
-            .Where(x => x.User.Routes.Any(route => route.Id == request.RouteId))
+            .Where(x => x.Driver.Routes.Any(route => route.Id == request.RouteId))
             .Select(x => new CarDto
             {
                 FuelConsumption = x.FuelConsumption,

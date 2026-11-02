@@ -26,7 +26,7 @@ internal sealed class CreateCarCommandHandler : IRequestHandler<CreateCarCommand
     {
         var newCar = new CarEntity
         {
-            UserId = request.UserId,
+            DriverId = request.UserId,
             Name = request.Name,
             Seats = request.Seats,
             FuelConsumption = request.FuelConsumption,

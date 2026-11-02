@@ -27,10 +27,6 @@
     <ItemGroup>
       <Folder Include="Reservations\Queries\" />
       <Folder Include="Reservations\Results\" />
-      <Folder Include="Routes\Commands\" />
-      <Folder Include="Routes\Queries\" />
-      <Folder Include="Routes\Results\" />
-      <Folder Include="Routes\Services\" />
     </ItemGroup>
 
 </Project>

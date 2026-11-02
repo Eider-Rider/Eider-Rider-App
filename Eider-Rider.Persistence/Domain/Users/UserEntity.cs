@@ -22,7 +22,7 @@ internal class UserEntityConfiguration : IEntityTypeConfiguration<UserEntity>
         builder.HasOne(x => x.RefreshToken);
 
         builder.HasOne(x => x.Car)
-            .WithOne(x => x.User)
-            .HasForeignKey<CarEntity>(x => x.UserId);
+            .WithOne(x => x.Driver)
+            .HasForeignKey<CarEntity>(x => x.DriverId);
     }
 }

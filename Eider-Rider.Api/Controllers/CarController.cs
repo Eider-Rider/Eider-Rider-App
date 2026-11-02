@@ -1,0 +1,59 @@
+using DispatchR;
+using Eider_Rider.Api.Requests.Cars;
+using Eider_Rider.Core.Cars.Commands;
+using Eider_Rider.Core.Cars.Queries;
+using Eider_Rider.Core.Cars.Results;
+using Eider_Rider.Core.Common.Abstractions;
+using Eider_Rider.Persistence.Enums;
+using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Eider_Rider.Api.Controllers;
+
+public static class CarController
+{
+    public static IEndpointRouteBuilder MapCars(this IEndpointRouteBuilder endpoints)
+    {
+        var group = endpoints.MapGroup("/cars");
+
+        group.WithTags("Users");
+
+        group.MapPost("/create", CreateCarAsync);
+
+        group.MapGet("/", GetCarByUserIdAsync)
+            .RequireAuthorization(PolicyNames.Authenticated);
+        
+        return endpoints;
+    }
+
+    private static async Task<Ok<CarDto>> GetCarByUserIdAsync([FromServices] IMediator mediator,
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
+    {
+        var driverId = authorizedUserProvider.GetCurrentUserId();
+
+        var car = await mediator.Send(new GetCarByUserIdQuery
+        {
+            DriverId = driverId,
+        }, ct);
+
+        return TypedResults.Ok(car);
+    }
+
+    private static async Task<Ok<Guid>> CreateCarAsync([FromBody] CreateCarRequest request, 
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, [FromServices] IMediator mediator, 
+        CancellationToken ct)
+    {
+        var driverId = authorizedUserProvider.GetCurrentUserId();
+        
+        var carId = await mediator.Send(new CreateCarCommand
+        {
+            UserId = driverId,
+            Name = request.Name,
+            RegistrationNumber = request.RegistrationNumber,
+            FuelConsumption = request.FuelConsumption,
+            Seats = request.Seats,
+        }, ct);
+        
+        return TypedResults.Ok(carId);
+    }
+}

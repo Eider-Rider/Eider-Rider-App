@@ -2,9 +2,15 @@ using System.Reflection;
 using System.Security.Claims;
 using System.Text;
 using DispatchR.Extensions;
+using Eider_Rider.Api.Extensions;
 using Eider_Rider.Core;
+using Eider_Rider.Persistence;
+using Eider_Rider.Persistence.Domain.Users;
 using Eider_Rider.Persistence.Enums;
+using Eider_Rider.Persistence.Seeding;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Scalar.AspNetCore;
 
@@ -60,6 +66,8 @@ builder.Services.AddDispatchR(options =>
 
 var app = builder.Build();
 
+app.MapEndpoints();
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
@@ -74,5 +82,16 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.UseHttpsRedirection();
+
+using (var scope = app.Services.CreateScope())
+{
+    var userManager = scope.ServiceProvider.GetRequiredService<UserManager<UserEntity>>();
+    var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<RoleEntity>>();
+    
+    var context = scope.ServiceProvider.GetRequiredService<EiderRiderDbContext>();
+    await context.Database.MigrateAsync();
+    
+    await AppSeeder.SeedAsync(context, userManager, roleManager);
+}
 
 app.Run();

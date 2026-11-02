@@ -6,24 +6,24 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Eider_Rider.Core.Cars.Queries;
 
-public record GetCarByIdQuery : IRequest<GetCarByIdQuery, Task<CarDto>>
+public record GetCarByUserIdQuery : IRequest<GetCarByUserIdQuery, Task<CarDto>>
 {
-    public required Guid CarId { get; init; }
+    public required Guid DriverId { get; init; }
 }
 
-internal sealed class GetCarByIdQueryHandler : IRequestHandler<GetCarByIdQuery, Task<CarDto>>
+internal sealed class GetCarByUserIdQueryHandler : IRequestHandler<GetCarByUserIdQuery, Task<CarDto>>
 {
     private readonly EiderRiderDbContext _dbContext;
 
-    public GetCarByIdQueryHandler(EiderRiderDbContext dbContext)
+    public GetCarByUserIdQueryHandler(EiderRiderDbContext dbContext)
     {
         _dbContext = dbContext;
     }
 
-    public async Task<CarDto> Handle(GetCarByIdQuery request, CancellationToken ct)
+    public async Task<CarDto> Handle(GetCarByUserIdQuery request, CancellationToken ct)
     {
         var car = await _dbContext.Cars
-            .Where(x => x.Id == request.CarId)
+            .Where(x => x.DriverId == request.DriverId)
             .Select(x => new CarDto
             {
                 FuelConsumption = x.FuelConsumption,
@@ -34,6 +34,6 @@ internal sealed class GetCarByIdQueryHandler : IRequestHandler<GetCarByIdQuery, 
             .AsNoTracking()
             .FirstOrDefaultAsync(ct);
         
-        return car ?? throw new EntityNotFoundException("Car not found for ID: " + request.CarId);
+        return car ?? throw new EntityNotFoundException("Car not found for ID: " + request.DriverId);
     }
 }
