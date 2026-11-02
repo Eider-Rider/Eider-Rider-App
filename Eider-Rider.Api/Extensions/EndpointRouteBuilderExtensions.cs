@@ -7,6 +7,7 @@ internal static class EndpointRouteBuilderExtensions
     public static IEndpointRouteBuilder MapEndpoints(this IEndpointRouteBuilder endpoints)
     {
         endpoints.MapUsers();
+        endpoints.MapCars();
         
         return endpoints;
     }

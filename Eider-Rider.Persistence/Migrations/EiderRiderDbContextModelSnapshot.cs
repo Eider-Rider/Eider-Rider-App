@@ -37,6 +37,9 @@ namespace Eider_Rider.Persistence.Migrations
                     b.Property<Guid>("CreatedById")
                         .HasColumnType("uuid");
 
+                    b.Property<Guid>("DriverId")
+                        .HasColumnType("uuid");
+
                     b.Property<decimal>("FuelConsumption")
                         .HasColumnType("numeric");
 
@@ -54,14 +57,11 @@ namespace Eider_Rider.Persistence.Migrations
                     b.Property<DateTime>("UpdatedAt")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<Guid>("UserId")
-                        .HasColumnType("uuid");
-
                     b.HasKey("Id");
 
                     b.HasIndex("CreatedById");
 
-                    b.HasIndex("UserId")
+                    b.HasIndex("DriverId")
                         .IsUnique();
 
                     b.ToTable("Cars");
@@ -388,15 +388,15 @@ namespace Eider_Rider.Persistence.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Eider_Rider.Persistence.Domain.Users.UserEntity", "User")
+                    b.HasOne("Eider_Rider.Persistence.Domain.Users.UserEntity", "Driver")
                         .WithOne("Car")
-                        .HasForeignKey("Eider_Rider.Persistence.Domain.Cars.CarEntity", "UserId")
+                        .HasForeignKey("Eider_Rider.Persistence.Domain.Cars.CarEntity", "DriverId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("CreatedBy");
 
-                    b.Navigation("User");
+                    b.Navigation("Driver");
                 });
 
             modelBuilder.Entity("Eider_Rider.Persistence.Domain.Reservations.ReservationEntity", b =>
