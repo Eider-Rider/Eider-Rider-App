@@ -13,7 +13,7 @@ public record CreateReservationCommand : IRequest<CreateReservationCommand, Task
     public required Guid RouteId { get; init; }
     public required Guid PassengerId { get; init; }
     public required Point PickupPoint { get; init; }
-    public required Point DropoffPoint { get; init; }
+    public required Point DropOffPoint { get; init; }
 }
 
 internal class CreateReservationCommandHandler : IRequestHandler<CreateReservationCommand, Task<Guid>>
@@ -41,7 +41,7 @@ internal class CreateReservationCommandHandler : IRequestHandler<CreateReservati
             PassengerId = request.PassengerId,
             Status = ReservationStatus.Pending,
             PickupPoint = request.PickupPoint,
-            DropOffPoint = request.DropoffPoint
+            DropOffPoint = request.DropOffPoint
         };
 
         _dbContext.Add(reservation);

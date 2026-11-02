@@ -16,17 +16,18 @@ public static class CarController
     {
         var group = endpoints.MapGroup("/cars");
 
-        group.WithTags("Users");
+        group.WithTags("Cars");
 
-        group.MapPost("/create", CreateCarAsync);
+        group.MapPost("/create", CreateCarAsync)
+            .RequireAuthorization(PolicyNames.Driver);
 
-        group.MapGet("/", GetCarByUserIdAsync)
+        group.MapGet("/", GetMyCarAsync)
             .RequireAuthorization(PolicyNames.Authenticated);
         
         return endpoints;
     }
 
-    private static async Task<Ok<CarDto>> GetCarByUserIdAsync([FromServices] IMediator mediator,
+    private static async Task<Ok<CarDto>> GetMyCarAsync([FromServices] IMediator mediator,
         [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
     {
         var driverId = authorizedUserProvider.GetCurrentUserId();

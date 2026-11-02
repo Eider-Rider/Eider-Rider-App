@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Eider_Rider.Core.Cars.Queries;
 
+//TODO: remove if not used in final version
 public record GetCarByRouteIdQuery : IRequest<GetCarByRouteIdQuery, Task<CarDto>>
 {
     public required Guid RouteId { get; init; }

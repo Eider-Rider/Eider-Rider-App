@@ -8,6 +8,8 @@ internal static class EndpointRouteBuilderExtensions
     {
         endpoints.MapUsers();
         endpoints.MapCars();
+        endpoints.MapReservations();
+        endpoints.MapRoutes();
         
         return endpoints;
     }

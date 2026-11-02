@@ -24,9 +24,4 @@
       <ProjectReference Include="..\Eider-Rider.Persistence\Eider-Rider.Persistence.csproj" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="Reservations\Queries\" />
-      <Folder Include="Reservations\Results\" />
-    </ItemGroup>
-
 </Project>
