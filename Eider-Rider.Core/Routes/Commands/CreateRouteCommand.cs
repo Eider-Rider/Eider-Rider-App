@@ -1,4 +1,5 @@
 using DispatchR.Abstractions.Send;
+using Eider_Rider.Core.Routes.Services;
 using Eider_Rider.Persistence;
 using Eider_Rider.Persistence.Domain.Routes;
 using NetTopologySuite.Geometries;
@@ -25,6 +26,14 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
 
     public async Task<Guid> Handle(CreateRouteCommand request, CancellationToken ct)
     {
+        var calculationRequest = new RouteLengthCalculator.RouteLengthCalculationRequest
+        {
+            Start = request.Start,
+            End = request.End
+        };
+        
+        var distance = await RouteLengthCalculator.CalculateRouteLength(calculationRequest, ct);
+        
         var route = new RouteEntity
         {
             DriverId = request.DriverId,
@@ -32,6 +41,7 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
             Start = request.Start,
             EndAddressName = request.EndAddressName,
             End = request.End,
+            Distance = distance
         };
         
         _dbContext.Routes.Add(route);

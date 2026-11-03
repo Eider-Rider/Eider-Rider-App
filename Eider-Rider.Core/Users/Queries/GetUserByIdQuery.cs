@@ -26,6 +26,7 @@ internal sealed class GetUserByIdQueryHandler : IRequestHandler<GetUserByIdQuery
             .Where(x => x.Id == request.UserId)
             .Select(x => new UserDto
             {
+                PhoneNumber = x.PhoneNumber,
                 Email = x.Email,
                 Username = x.UserName
             })
