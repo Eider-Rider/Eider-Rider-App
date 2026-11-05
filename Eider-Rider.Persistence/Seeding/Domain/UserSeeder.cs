@@ -44,6 +44,7 @@ public class UserSeeder
             faker.RuleFor(x => x.UserName, f => f.Internet.UserName());
             faker.RuleFor(x => x.Email, f => f.Internet.Email());
             faker.RuleFor(x => x.EmailConfirmed, f => true);
+            faker.RuleFor(x => x.PhoneNumber, f => f.Phone.PhoneNumber());
 
             var users = faker.Generate(50);
 

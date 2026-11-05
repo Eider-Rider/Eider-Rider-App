@@ -125,8 +125,8 @@ namespace Eider_Rider.Persistence.Migrations
                     b.Property<DateTimeOffset>("DepartureTime")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<long>("Distance")
-                        .HasColumnType("bigint");
+                    b.Property<double>("Distance")
+                        .HasColumnType("double precision");
 
                     b.Property<Guid>("DriverId")
                         .HasColumnType("uuid");

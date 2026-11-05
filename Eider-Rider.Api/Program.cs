@@ -3,6 +3,7 @@ using System.Security.Claims;
 using System.Text;
 using DispatchR.Extensions;
 using Eider_Rider.Api.Extensions;
+using Eider_Rider.Api.Utils;
 using Eider_Rider.Core;
 using Eider_Rider.Persistence;
 using Eider_Rider.Persistence.Domain.Users;
@@ -16,7 +17,10 @@ using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddOpenApi();
+builder.Services.AddOpenApi(options =>
+{
+    options.AddDocumentTransformer<BearerSecuritySchemeTransformer>();
+});
 
 builder.Services.AddCoreServices(builder.Configuration);
 
