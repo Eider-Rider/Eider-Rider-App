@@ -8,7 +8,7 @@ public record GetMatchedRouteQuery : IRequest<GetMatchedRouteQuery, Task<RouteDt
 {
     public required Point Start { get; init; }
     public required Point End { get; init; }
-    public required double DistanceFromStartPoint { get; init; }
+    public required double SearchRadiusMeters { get; init; }
 }
 
 internal class GetMatchedRouteQueryHandler : IRequestHandler<GetMatchedRouteQuery, Task<RouteDto>>

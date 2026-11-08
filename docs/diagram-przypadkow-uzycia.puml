@@ -1,0 +1,49 @@
+@startuml
+left to right direction
+
+skinparam nodesep 20
+skinparam ranksep 50
+
+actor "Pasażer" as Passenger
+actor "Kierowca" as Driver
+
+rectangle "Eider-Rider" {
+  usecase "Zarejestrowanie się /\nzalogowanie" as Authenticate
+  usecase "Wyszukanie przejazdu\n(punkt startowy, promień,\ncel, data i godzina)" as Search
+  usecase "Znalezienie najlepiej\ndopasowanej oferty" as Match
+  usecase "Złożenie rezerwacji miejsca" as Reserve
+  usecase "Sprawdzenie statusu rezerwacji" as Status
+  usecase "Otrzymanie danych kontaktowych\nkierowcy" as Contact
+
+  usecase "Opublikowanie oferty przejazdu\n(trasa, data i godzina)" as Offer
+  usecase "Określenie liczby wolnych miejsc" as Seats
+  usecase "Wyświetlenie własnych ofert" as MyOffers
+  usecase "Podanie danych pojazdu\n(opis, numer rejestracyjny,\nśrednie spalanie)" as Vehicle
+  usecase "Obliczenie propozycji\npodziału kosztów" as Costs
+  usecase "Akceptacja rezerwacji" as Accept
+  usecase "Odrzucenie rezerwacji" as Reject
+  usecase "Przeglądanie rezerwacji\ndla swoich ofert" as Review
+}
+
+Passenger -- Authenticate
+Passenger -- Search
+Passenger -- Reserve
+Passenger -- Status
+Passenger -- Contact
+
+Driver -- Authenticate
+Driver -- Offer
+Driver -- Accept
+Driver -- Reject
+Driver -- MyOffers
+Driver -- Review
+
+Search ..> Match : <<include>>
+Offer ..> Seats : <<include>>
+Offer ..> Vehicle : <<include>>
+Offer ..> Costs : <<include>>
+Accept .> Review : <<extend>>
+Reject .> Review : <<extend>>
+Contact ..> Accept : <<extend>>\n[po akceptacji]
+
+@enduml

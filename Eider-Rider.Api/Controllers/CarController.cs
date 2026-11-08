@@ -14,7 +14,7 @@ public static class CarController
 {
     public static IEndpointRouteBuilder MapCars(this IEndpointRouteBuilder endpoints)
     {
-        var group = endpoints.MapGroup("/cars");
+        var group = endpoints.MapGroup("/car");
 
         group.WithTags("Cars");
 

@@ -1,0 +1,85 @@
+@startuml
+left to right direction
+skinparam monochrome false
+skinparam shadowing false
+
+entity "USER" as USER {
+    * Id : uuid <<PK>>
+    --
+    UserName : string
+    Email : string
+    PhoneNumber : string
+}
+
+entity "ROLE" as ROLE {
+    * Id : uuid <<PK>>
+    --
+    Name : string
+}
+
+entity "USER_ROLE" as USER_ROLE {
+    * UserId : uuid <<PK, FK>>
+    * RoleId : uuid <<PK, FK>>
+}
+
+entity "REFRESH_TOKEN" as REFRESH_TOKEN {
+    * Id : uuid <<PK>>
+    --
+    Token : string
+    ExpiresAt : datetime
+    UserId : uuid <<FK>>
+}
+
+entity "CAR" as CAR {
+    * Id : uuid <<PK>>
+    --
+    Name : string
+    Seats : int
+    FuelConsumption : decimal
+    RegistrationNumber : string
+    UserId : uuid <<FK>>
+    CreatedById : uuid <<FK>>
+    CreatedAt : datetime
+    UpdatedAt : datetime
+}
+
+entity "ROUTE" as ROUTE {
+    * Id : uuid <<PK>>
+    --
+    StartAddressName : string
+    Start : point
+    EndAddressName : string
+    End : point
+    Distance : double
+    DepartureTime : datetime
+    DriverId : uuid <<FK>>
+    CreatedById : uuid <<FK>>
+    CreatedAt : datetime
+    UpdatedAt : datetime
+}
+
+entity "RESERVATION" as RESERVATION {
+    * Id : uuid <<PK>>
+    --
+    RouteId : uuid <<FK>>
+    PassengerId : uuid <<FK>>
+    Status : string
+    PickupPoint : point
+    DropOffPoint : point
+    CreatedById : uuid <<FK>>
+    CreatedAt : datetime
+    UpdatedAt : datetime
+}
+
+USER ||--o| REFRESH_TOKEN : "has"
+USER ||--o| CAR : "owns"
+USER ||--o{ ROUTE : "drives"
+USER ||--o{ RESERVATION : "books"
+ROUTE ||--o{ RESERVATION : "has"
+USER ||--o{ USER_ROLE : "assigned"
+ROLE ||--o{ USER_ROLE : "includes"
+USER ||--o{ CAR : "creates"
+USER ||--o{ ROUTE : "creates"
+USER ||--o{ RESERVATION : "creates"
+
+@enduml
