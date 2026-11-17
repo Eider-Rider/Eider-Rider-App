@@ -34,6 +34,7 @@ internal class GetAllRoutesByUserIdQueryHandler : IRequestHandler<GetAllRoutesBy
                 EndLatitude = x.End.Y,
                 Distance = x.Distance,
                 DepartureTime = x.DepartureTime,
+                ArrivalTime = x.ArrivalTime
             })
             .AsNoTracking()
             .ToListAsync(ct);

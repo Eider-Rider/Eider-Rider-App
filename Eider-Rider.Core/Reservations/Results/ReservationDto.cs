@@ -11,4 +11,8 @@ public class ReservationDto
     public required double PickupLatitude { get; init; }
     public required double DropOffLongitude { get; init; }
     public required double DropOffLatitude { get; init; }
+    public required string RouteStartAddressName { get; init; }
+    public required string RouteEndAddressName { get; init; }
+    public required DateTimeOffset DepartureTime { get; init; }
+    public required DateTimeOffset ArrivalTime { get; init; }
 }

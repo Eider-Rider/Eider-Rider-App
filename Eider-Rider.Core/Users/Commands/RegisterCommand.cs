@@ -15,6 +15,7 @@ public record RegisterCommand : IRequest<RegisterCommand, Task<TokenDto>>
     public required string Email { get; init; }
     public required string Username { get; init; }
     public required string Password { get; init; }
+    public required string PhoneNumber { get; init; }
     public required RoleNames Role { get; init; }
 }
 
@@ -36,6 +37,7 @@ internal sealed class RegisterCommandHandler : TokenCommandHandlerBase, IRequest
         var user = new UserEntity
         {
             Email = request.Email,
+            PhoneNumber = request.PhoneNumber,
             UserName = request.Username
         };
 

@@ -11,5 +11,7 @@ public class AppSeeder
     {
         await RoleSeeder.SeedRolesAsync(dbContext, roleManager);
         await UserSeeder.SeedUsersAsync(dbContext, userManager);
+        await CarSeeder.SeedCarsAsync(dbContext);
+        await RouteSeeder.SeedRoutesAsync(dbContext);
     }
 }

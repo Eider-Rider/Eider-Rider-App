@@ -19,7 +19,7 @@ public static class CarController
         group.WithTags("Cars");
 
         group.MapPost("/create", CreateCarAsync)
-            .RequireAuthorization(PolicyNames.Driver);
+            .RequireAuthorization(PolicyNames.Driver, PolicyNames.Admin);
 
         group.MapGet("/", GetMyCarAsync)
             .RequireAuthorization(PolicyNames.Authenticated);

@@ -14,6 +14,7 @@ public class RouteEntity : EntityBase
     public required string EndAddressName { get; init; }
     public required Point End { get; init; }
     public double Distance { get; set; }
+    public DateTimeOffset ArrivalTime { get; set; }
     public DateTimeOffset DepartureTime { get; set; }
     public required Guid DriverId { get; init; }
     public UserEntity Driver { get; set; }

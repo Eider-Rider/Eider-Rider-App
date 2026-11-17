@@ -1,0 +1,944 @@
+@lat; @lon;@addr
+51.0435646; 16.9720760; Fiołkowa; 16/1D; 55-040; Bielany Wrocławskie
+51.0371885; 16.9771349; Przystankowa; 2; 55-040; Ślęza
+51.0436621; 16.9720694; Fiołkowa; 16; ; Bielany Wrocławskie
+51.0434167; 16.9722365; Fiołkowa; 16; ; Bielany Wrocławskie
+50.9757963; 16.9333577; Aleja Pałacowa; 1; 55-040; Kobierzyce
+51.0405727; 16.9859901; Szyszkowa; 6; 55-040; Ślęza
+51.0407236; 16.9861909; Szyszkowa; 6; 55-040; Ślęza
+51.1784389; 17.2002641; Robotnicza; 40; 55-095; Długołęka
+51.1816506; 17.1974539; Wrocławska; 40; ; Długołęka
+51.0541389; 17.0102331; Malownicza; 17; 52-200; Wrocław
+51.0542576; 17.0102958; Malownicza; 19; 52-200; Wrocław
+51.0543900; 17.0103517; Malownicza; 21; 52-200; Wrocław
+51.0545149; 17.0104179; Malownicza; 23; 52-200; Wrocław
+51.0550416; 17.0054442; Bajeczna; 1; 52-200; Wysoka
+51.0553116; 17.0054904; Bajeczna; 2; 52-200; Wysoka
+51.0554262; 17.0055317; Bajeczna; 2A; 52-200; Wysoka
+51.0555478; 17.0055983; Bajeczna; 2B; 52-200; Wysoka
+51.0555064; 17.0057458; Bajeczna; 2C; 52-200; Wysoka
+51.0553902; 17.0056878; Bajeczna; 2D; 52-200; Wysoka
+51.0552831; 17.0056232; Bajeczna; 2E; 52-200; Wysoka
+51.0549855; 17.0056976; Bajeczna; 3; 52-200; Wysoka
+51.0552133; 17.0059710; Bajeczna; 4; 52-200; Wysoka
+51.0553389; 17.0060024; Bajeczna; 4A; 52-200; Wysoka
+51.0554610; 17.0060725; Bajeczna; 4B; 52-200; Wysoka
+51.0554128; 17.0062254; Bajeczna; 4C; 52-200; Wysoka
+51.0552920; 17.0061656; Bajeczna; 4D; 52-200; Wysoka
+51.0551892; 17.0060647; Bajeczna; 4E; 52-200; Wysoka
+51.0549156; 17.0059338; Bajeczna; 5; 52-200; Wysoka
+51.0548732; 17.0062013; Bajeczna; 7; 52-200; Wysoka
+51.0549831; 17.0071338; Bajeczna; 8; 52-200; Wysoka
+51.0550529; 17.0071669; Bajeczna; 8A; 52-200; Wysoka
+51.0551745; 17.0072337; Bajeczna; 8B; 52-200; Wysoka
+51.0551400; 17.0074160; Bajeczna; 8C; 52-200; Wysoka
+51.0550156; 17.0073482; Bajeczna; 8D; 52-200; Wysoka
+51.0549514; 17.0073132; Bajeczna; 8E; 52-200; Wysoka
+51.0547708; 17.0065700; Bajeczna; 9; 52-200; Wysoka
+51.0547539; 17.0066745; Bajeczna; 9A; 52-200; Wysoka
+51.0547274; 17.0067662; Bajeczna; 9B; 52-200; Wysoka
+51.0546951; 17.0068729; Bajeczna; 9C; 52-200; Wysoka
+51.0546531; 17.0069046; Bajeczna; 9D; 52-200; Wysoka
+51.0546347; 17.0070026; Bajeczna; 9E; 52-200; Wysoka
+51.0546116; 17.0070920; Bajeczna; 9F; 52-200; Wysoka
+51.0545836; 17.0071885; Bajeczna; 9G; 52-200; Wysoka
+51.0193267; 16.9196025; Świdnicka; 6; 55-040; Tyniec Mały
+51.0192320; 16.9194772; Świdnicka; 6; 55-040; Tyniec Mały
+50.9698184; 16.9318099; Wincentego Witosa; 5; 55-040; Kobierzyce
+51.0219082; 16.9155115; Malownicza; 1; 55-040; Tyniec Mały
+51.0225270; 16.9144715; Malownicza; 10; 55-040; Tyniec Mały
+51.0222926; 16.9143154; Malownicza; 11; 55-040; Tyniec Mały
+51.0225951; 16.9142851; Malownicza; 12; 55-040; Tyniec Mały
+51.0227451; 16.9145105; Malownicza; 16; 55-040; Tyniec Mały
+51.0228214; 16.9137738; Malownicza; 17; 55-040; Tyniec Mały
+51.0226851; 16.9146968; Malownicza; 18; 55-040; Tyniec Mały
+51.0229522; 16.9137824; Malownicza; 19; 55-040; Tyniec Mały
+51.0221399; 16.9156632; Malownicza; 2; 55-040; Tyniec Mały
+51.0225624; 16.9150348; Malownicza; 20; 55-040; Tyniec Mały
+51.0224970; 16.9152298; Malownicza; 22; 55-040; Tyniec Mały
+51.0235028; 16.9140251; Malownicza; 23; 55-040; Tyniec Mały
+51.0223934; 16.9155505; Malownicza; 24; 55-040; Tyniec Mały
+51.0234565; 16.9141508; Malownicza; 25; 55-040; Tyniec Mały
+51.0223198; 16.9157672; Malownicza; 26; 55-040; Tyniec Mały
+51.0231512; 16.9140901; Malownicza; 27; 55-040; Tyniec Mały
+51.0230967; 16.9142634; Malownicza; 29; 55-040; Tyniec Mały
+51.0219737; 16.9153078; Malownicza; 3; 55-040; Tyniec Mały
+51.0229577; 16.9146968; Malownicza; 31; 55-040; Tyniec Mały
+51.0229004; 16.9148745; Malownicza; 33; 55-040; Tyniec Mały
+51.0226933; 16.9155332; Malownicza; 37; 55-040; Tyniec Mały
+51.0226306; 16.9157412; Malownicza; 39; 55-040; Tyniec Mały
+51.0222054; 16.9154378; Malownicza; 4; 55-040; Tyniec Mały
+51.0220909; 16.9149481; Malownicza; 5; 55-040; Tyniec Mały
+51.0223335; 16.9150695; Malownicza; 6; 55-040; Tyniec Mały
+51.0221481; 16.9147488; Malownicza; 7; 55-040; Tyniec Mały
+51.0223989; 16.9148701; Malownicza; 8; 55-040; Tyniec Mały
+51.0222326; 16.9144931; Malownicza; 9; 55-040; Tyniec Mały
+51.0283722; 16.7727507; Cypriana Kamila Norwida; 10; 55-080; Kąty Wrocławskie
+51.0305547; 16.7706355; Rynek; 4; 55-080; Kąty Wrocławskie
+51.0236496; 16.9291075; Dolna; 10; 55-040; Tyniec Mały
+51.0235976; 16.9292779; Dolna; 10a; 55-040; Tyniec Mały
+51.0762755; 17.2926435; Leśna; 75; 55-003; Chrząstawa Mała
+51.1434382; 17.2171880; Sportowa; 11; 55-093; Piecowice
+51.1433072; 17.2171254; Sportowa; 13; 55-093; Piecowice
+51.1441021; 17.2174665; Sportowa; 3; 55-093; Piecowice
+51.1439802; 17.2174106; Sportowa; 5; 55-093; Piecowice
+51.1438410; 17.2173467; Sportowa; 7; 55-093; Piecowice
+51.1435620; 17.2172472; Sportowa; 9; 55-093; Piecowice
+51.0971251; 17.1931331; Makowa; 2; 55-002; Dobrzykowice
+51.0930695; 17.1925611; Wrocławska; 12; 55-002; Dobrzykowice
+51.0320857; 17.1502052; Jana Pawła II; 27b; 55-011; Siechnice
+51.0650023; 17.2275217; Wojnowicka; 10; 55-003; Jeszkowice
+51.0654677; 17.2254992; Główna; 68; 55-003; Jeszkowice
+51.0667399; 17.2299400; Zielonego Dębu; 7; 55-003; Jeszkowice
+51.0845057; 17.2209266; Zielona; 15; 55-003; Nadolice Małe
+51.0859555; 17.2371008; Rzeczna; 10; 55-003; Nadolice Wielkie
+51.1241346; 17.2481319; Szkolna; 4; 55-093; Brzezia Łąka
+51.1162273; 17.2452612; Młyńska; 16; 55-093; Brzezia Łąka
+51.1153569; 17.2478430; Młyńska; 36; 55-093; Brzezia Łąka
+51.0325098; 17.1497347; Jana Pawła II; 20; ; Siechnice
+51.0774337; 17.2825605; Leśna; 34; 55-003; Chrząstawa Mała
+51.0776070; 17.2836765; Leśna; 35; 55-003; Chrząstawa Mała
+51.0776521; 17.2861089; Leśna; 41; 55-003; Chrząstawa Mała
+51.1370331; 17.1773428; Wilczycka; 14; 55-093; Kiełczów
+51.1877386; 17.2281313; Aleja Spacerowa; 1; 55-095; Byków
+51.1887708; 17.2311782; Aleja Spacerowa; 19; 55-095; Byków
+51.1818429; 17.2234202; Przemysłowa; 7; 55-095; Byków
+51.1633900; 17.2145776; Kryształowa; 1/1; 55-095; Kamień
+51.1633797; 17.2146998; Kryształowa; 1/2; 55-095; Kamień
+51.1634259; 17.2141511; Kryształowa; 2/1; 55-095; Kamień
+51.1634167; 17.2142611; Kryształowa; 2/2; 55-095; Kamień
+51.0497081; 17.0008251; Brzozowa; 2; 52-200; Wysoka
+51.0459078; 17.0134133; Malinowa; 10; 52-200; Wysoka
+51.0467421; 16.9578399; Czekoladowa; 14A; 55-040; Bielany Wrocławskie
+51.2329041; 17.1066223; Polna; 1; 55-095; Siedlec
+51.2307528; 17.0979924; Jeździecka; 11; 55-095; Siedlec
+51.2314271; 17.1224749; Cicha; 11a; 55-095; Siedlec
+51.2360425; 17.1082099; Piaskowa; 12; 55-095; Siedlec
+51.2329598; 17.1130998; Różana; 12; 55-095; Siedlec
+51.2314786; 17.1229487; Cicha; 13a; 55-095; Siedlec
+51.2321591; 17.1247253; Cicha; 14; 55-095; Siedlec
+51.2361397; 17.1077601; Piaskowa; 14; 55-095; Siedlec
+51.2358068; 17.1188983; Wrocławska; 15; 55-095; Siedlec
+51.2318826; 17.1242826; Cicha; 19; 55-095; Siedlec
+51.2316172; 17.1243179; Cicha; 19a; 55-095; Siedlec
+51.2319574; 17.1247350; Cicha; 21; 55-095; Siedlec
+51.2359795; 17.1046207; Leśna; 21; 55-095; Siedlec
+51.2316424; 17.1247783; Cicha; 21a; 55-095; Siedlec
+51.2151502; 17.1169940; Energetyczna; 22; 55-095; Pasikurowice
+51.2150026; 17.1170319; Energetyczna; 24; 55-095; Pasikurowice
+51.2283390; 17.1068610; Wiśniowa; 26; 55-095; Siedlec
+51.2358189; 17.1067948; Miła; 27; 55-095; Siedlec
+51.2113149; 17.1068540; Wrocławska; 27; 55-095; Pasikurowice
+51.2318623; 17.1072758; Ogrodowa; 3; 55-095; Siedlec
+51.2323343; 17.1057500; Polna; 3; 55-095; Siedlec
+51.2322472; 17.1178002; Wrocławska; 31; 55-095; Siedlec
+51.2315493; 17.1165516; Wrocławska; 37; 55-095; Siedlec
+51.2320883; 17.1081688; Ogrodowa; 4; 55-095; Siedlec
+51.2341268; 17.1129533; Piaskowa; 4; 55-095; Siedlec
+51.2116231; 17.1059752; Słoneczna; 4; 55-095; Pasikurowice
+51.2350698; 17.1224756; Wrocławska; 4; 55-095; Siedlec
+51.2343020; 17.1046402; Leśna; 40; 55-095; Siedlec
+51.2100998; 17.1048041; Wrocławska; 43; 55-095; Pasikurowice
+51.2305078; 17.1148846; Wrocławska; 43; 55-095; Siedlec
+51.2090803; 17.1065499; Lipowa; 6; 55-095; Pasikurowice
+51.2346670; 17.1218775; Wrocławska; 6; 55-095; Siedlec
+51.2321619; 17.1098471; Leśna; 8; 55-095; Siedlec
+51.2090236; 17.1066745; Lipowa; 8; 55-095; Pasikurowice
+51.2101774; 17.1011993; Miodowa; 8; 55-095; Pasikurowice
+51.2317071; 17.1133505; Miła; 8; 55-095; Siedlec
+51.2349250; 17.1114363; Piaskowa; 8; 55-095; Siedlec
+51.0297459; 16.7717270; Rynek; 18; 55-080;
+51.0322095; 16.7663686; Stanisława Staszica; 4; 55-080;
+51.0378388; 16.7537703; 1 Maja; 88; 55-080;
+51.0720236; 16.8811973; Dworcowa; 2; 55-080; Smolec
+51.0730267; 16.8836179; Główna; 82; 55-080; Smolec
+51.0852191; 16.9071689; Bukowa; 1; 55-080; Smolec
+50.8952119; 16.7443792; Świętego Jakuba; 30; 55-050; Sobótka
+50.8943730; 16.7443510; Świętego Jakuba; 40; 55-050; Sobótka
+50.8943103; 16.7443530; Świętego Jakuba; 42; 55-050; Sobótka
+51.0358409; 16.7608532; Michała Drzymały; 13; 55-080;
+50.9832909; 17.0360776; Wrocławska; 6b; 55-020; Żórawina
+50.9833618; 17.0361366; Wrocławska; 6a; 55-020; Żórawina
+50.9853966; 17.0414892; Sportowa; 22; 55-020; Żórawina
+50.9853250; 17.0416518; Sportowa; 24; 55-020; Żórawina
+50.9851509; 17.0435027; Sportowa; 21; 55-020; Żórawina
+51.1364956; 17.1772515; Wilczycka; 14; 55-093; Kiełczów
+51.1746582; 17.1800800; Wrocławska; 52; 55-095; Długołęka
+51.1785230; 17.2002369; Robotnicza; 42; 55-095; Długołęka
+51.1730664; 17.1853919; Słoneczna; 102; 55-095; Długołęka
+51.1730919; 17.1851920; Słoneczna; 104; 55-095; Długołęka
+51.1730249; 17.1852102; Wiejska; 50a; 55-095; Długołęka
+51.1763443; 17.1918416; Władysława Broniewskiego; 11; 55-090; Długołęka
+51.0484836; 16.9626522; Czekoladowa; 9; 55-040; Bielany Wrocławskie
+51.1791400; 17.2000545; Robotnicza; 50; 55-095; Długołęka
+51.1791959; 17.2000417; Robotnicza; 52; 55-095; Długołęka
+51.1792939; 17.2000242; Robotnicza; 54; 55-095; Długołęka
+51.1772623; 17.2006454; Robotnicza; 18; 55-095; Długołęka
+51.1772833; 17.2007961; Robotnicza; 20; 55-095; Długołęka
+51.1808128; 17.2143061; Polna; 30; 55-095; Długołęka
+51.1808383; 17.2144972; Polna; 32; 55-095; Długołęka
+51.0327818; 16.7623144; 1 Maja; 40; 55-080; Kąty Wrocławskie
+51.0330537; 16.7617990; 1 Maja; 44; 55-080; Kąty Wrocławskie
+51.1759859; 17.2057167; Polna; 18; 55-095; Długołęka
+51.1760093; 17.2058701; Polna; 20; 55-095; Długołęka
+51.1704777; 17.1851707; Wierzbowa; 7; 55-095; Długołęka
+51.1703889; 17.1850385; Wierzbowa; 9; 55-095; Długołęka
+51.0344195; 16.9642023; Czereśniowa; 8; 55-040; Bielany Wrocławskie
+51.0340257; 16.9643141; Jabłoniowa; 1; 55-040; Bielany Wrocławskie
+51.0341194; 16.9642920; Jabłoniowa; 3; 55-040; Bielany Wrocławskie
+51.0343064; 16.9643629; Jabłoniowa; 5; 55-040; Bielany Wrocławskie
+51.0340347; 16.9641566; Czereśniowa; 2; 55-040; Bielany Wrocławskie
+51.0341300; 16.9641871; Czereśniowa; 4; 55-040; Bielany Wrocławskie
+51.0343166; 16.9641820; Czereśniowa; 6; 55-040; Bielany Wrocławskie
+51.0344061; 16.9643944; Jabłoniowa; 7; 55-040; Bielany Wrocławskie
+51.0343345; 16.9637978; Czereśniowa; 5; 55-040; Bielany Wrocławskie
+51.0344067; 16.9638171; Czereśniowa; 7; 55-040; Bielany Wrocławskie
+51.0340859; 16.9638507; Czereśniowa; 1; 55-040; Bielany Wrocławskie
+51.0341798; 16.9638771; Czereśniowa; 3; 55-040; Bielany Wrocławskie
+51.0341012; 16.9637114; Poziomkowa; 2; 55-040; Bielany Wrocławskie
+51.0342048; 16.9637399; Poziomkowa; 4; 55-040; Bielany Wrocławskie
+51.1799483; 17.2041073; Rzemieślnicza; 9; 55-095; Długołęka
+51.1723225; 17.2011082; Aleksandra Zawadzkiego; 4; 55-095; Długołęka
+51.1722973; 17.2009226; Aleksandra Zawadzkiego; 4a; 55-095; Długołęka
+51.2043719; 17.2065547; Trzebnicka; 90; 55-095; Szczodre
+51.1825719; 17.1887452; Marii Konopnickiej; 1B; 55-095; Długołęka
+51.1713339; 17.1858659; Aleksandra Zawadzkiego; 67; 55-095; Długołęka
+51.0930267; 17.1921779; Wrocławska; 8-10; 55-002; Dobrzykowice
+51.0443458; 17.1316338; Zachodnia; 9; 55-011; Siechnice
+50.9454578; 16.7343997; Główna; 2; 55-050; Wojnarowice
+50.9462057; 16.7279758; Główna; 16; 55-050; Wojnarowice
+50.9531022; 16.7606550; Lotnicza; 30; 55-050; Wojnarowice
+51.0534522; 16.9721689; Francuska; 6; 55-040; Bielany Wrocławskie
+51.1215965; 17.2658830; Główna; 20a; 55-093; Brzezia Łąka
+51.1435773; 17.1644218; Wrocławska; 20a; 55-093; Kiełczów
+51.1292568; 17.2131574; Wrocławska; 27; 55-093; Śliwice
+51.1903300; 17.1684931; Wrocławska; 20c; 55-095; Domaszczyn
+51.1224762; 17.2692959; Główna; 21; 55-093; Brzezia Łąka
+51.1464025; 17.1603135; Kasztanowa; 21; 55-093; Kiełczów
+51.1857712; 17.2362036; Kasztanowa; 21; 55-095; Byków
+51.1866372; 17.2731207; Kasztanowa; 21; 55-093; Borowa
+51.1419581; 17.1611550; Krótka; 21; 55-093; Kiełczów
+51.1895973; 17.1806014; Modrzewiowa; 21; 55-095; Szczodre
+51.1437923; 17.1694580; Parkowa; 21; 55-093; Kiełczów
+51.1207067; 17.2470953; Porzeczkowa; 21; 55-093; Brzezia Łąka
+51.1887715; 17.1723212; Różana; 21; 55-095; Domaszczyn
+51.1901868; 17.1399718; Stawowa; 21; 51-217; Pruszowice
+51.1871464; 17.1316066; Słoneczna; 21; 51-217; Pruszowice
+51.1426971; 17.1648342; Wrocławska; 21; 55-093; Kiełczów
+51.1292305; 17.2132693; Wrocławska; 29; 55-093; Śliwice
+51.1419431; 17.1613037; Krótka; 21a; 55-093; Kiełczów
+51.2344375; 17.1799587; Milicka; 21a; 55-095; Łozina
+51.1425150; 17.1621475; Krótka; 1c; 55-093; Kiełczów
+51.1226931; 17.1562510; Wilczycka; 1d; 51-361; Wilczyce
+51.1650037; 17.1654170; Kiełczowska; 1d; 55-095; Mirków
+51.1306806; 17.1475664; Wrocławska; 1g; 51-361; Wilczyce
+51.1307341; 17.1473765; Wrocławska; 1h; 51-361; Wilczyce
+51.1857134; 17.1857046; Brzozowa; 2; 55-095; Szczodre
+51.1690833; 17.1648416; Bukowa; 2; 55-095; Mirków
+51.1865692; 17.1851680; Cisowa; 2; 55-095; Szczodre
+51.1447045; 17.2167230; Cyprysowa; 2; 55-093; Piecowice
+51.1422917; 17.1638763; Dębowa; 2; 55-093; Kiełczów
+51.1950773; 17.1820121; Dębowa; 2; 55-095; Szczodre
+51.1956087; 17.1525586; Dębowa; 2; 55-095; Domaszczyn
+51.1417430; 17.2127465; Fiołkowa; 2; 55-093; Piecowice
+51.1860990; 17.1627553; Fiołkowa; 2; 55-095; Domaszczyn
+51.1929932; 17.2802361; Jaworowa; 2; 55-093; Borowa
+51.1746657; 17.1705320; Jaśminowa; 2; 55-095; Długołęka
+51.1447938; 17.2154544; Kamienna; 2; 55-093; Piecowice
+51.1240548; 17.2503688; Kasztanowa; 2; 55-093; Brzezia Łąka
+51.1427519; 17.1626310; Krótka; 2; 55-093; Kiełczów
+51.1910168; 17.1829385; Kwiatowa; 2; 55-095; Szczodre
+51.1484677; 17.1566257; Letnia; 2; 55-093; Kiełczów
+51.1857518; 17.1619638; Leśna; 2; 55-095; Domaszczyn
+51.1739703; 17.1972973; Liliowa; 2; 55-095; Długołęka
+51.1902642; 17.1818237; Liliowa; 2; 55-095; Szczodre
+51.1944239; 17.2795703; Lipowa; 2; 55-093; Borowa
+51.1894905; 17.1834395; Makowa; 2; 55-095; Szczodre
+51.1838511; 17.1862760; Mikołaja Reja; 2; 55-095; Długołęka
+51.1308500; 17.1696452; Miodowa; 2; 55-093; Kiełczów
+51.1917156; 17.1780215; Modrzewiowa; 2; 55-095; Szczodre
+51.1741692; 17.1991101; Nowa; 2; 55-095; Długołęka
+51.1689830; 17.1647948; Bukowa; 1; 55-095; Mirków
+51.1447051; 17.2162394; Cyprysowa; 1; 55-093; Piecowice
+51.1422210; 17.1642742; Dębowa; 1; 55-093; Kiełczów
+51.1711416; 17.1926594; Dębowa; 1; 55-095; Długołęka
+51.1482645; 17.1582604; Letnia; 14a; 55-093; Kiełczów
+51.1473201; 17.1582362; Ogrodowa; 14a; 55-093; Kiełczów
+51.1646170; 17.1612228; Rzemieślnicza; 14a; 55-095; Mirków
+51.1441353; 17.1589572; Wrocławska; 14a; 55-093; Kiełczów
+51.1278398; 17.2106256; Klonowa; 2; 55-093; Śliwice
+51.1438983; 17.1598841; Wrocławska; 14c; 55-093; Kiełczów
+51.1279730; 17.2101598; Klonowa; 3; 55-093; Śliwice
+51.1439684; 17.1602343; Wrocławska; 14d; 55-093; Kiełczów
+51.1281907; 17.2103014; Klonowa; 4; 55-093; Śliwice
+51.1700026; 17.1621806; Akacjowa; 15; 55-095; Mirków
+51.1687657; 17.1934657; Dębowa; 15; 55-095; Długołęka
+51.1226640; 17.2678877; Główna; 15; 55-093; Brzezia Łąka
+51.1422668; 17.1601588; Krótka; 15; 55-093; Kiełczów
+51.1900927; 17.1804463; Kwiatowa; 15; 55-095; Szczodre
+51.1486163; 17.1584089; Letnia; 15; 55-093; Kiełczów
+51.1333765; 17.1546629; Leśna; 15; 51-361; Wilczyce
+51.1441075; 17.1633168; Modrzewiowa; 15; 55-093; Kiełczów
+51.1906084; 17.1795778; Modrzewiowa; 15; 55-095; Szczodre
+51.1439406; 17.1695129; Parkowa; 15; 55-093; Kiełczów
+51.1368938; 17.1827704; Południowa; 15; 55-093; Kiełczów
+51.1949010; 17.1561838; Stawowa; 15; 55-095; Domaszczyn
+51.1904323; 17.1836053; Trzebnicka; 15; 55-095; Szczodre
+51.1460589; 17.1597065; Wiosenna; 15; 55-093; Kiełczów
+51.1852423; 17.1350095; Wrocławska; 15; 51-217; Pruszowice
+51.1901977; 17.1719677; Wrocławska; 15; 55-095; Domaszczyn
+51.1285447; 17.2117585; Jodłowa; 8; 55-093; Śliwice
+51.1464751; 17.1569375; Wiosenna; 1; 55-093; Kiełczów
+51.1870427; 17.1342341; Wrocławska; 1; 51-217; Pruszowice
+51.1723503; 17.1842944; Zachodnia; 1; 55-095; Długołęka
+51.1911220; 17.1693675; Zamkowa; 1; 55-095; Domaszczyn
+51.1763442; 17.1964105; Zielona; 1; 55-095; Długołęka
+51.1961714; 17.1876313; Świerkowa; 1; 55-095; Szczodre
+51.1231998; 17.2696609; Chmielna; 10; 55-093; Brzezia Łąka
+51.1983663; 17.2800174; Dębowa; 10; 55-093; Borowa
+51.1619366; 17.1728204; Jaśminowa; 10; 55-095; Mirków
+51.2321981; 17.1732250; Kościelna; 10; 55-095; Łozina
+51.1906276; 17.1810621; Kwiatowa; 10; 55-095; Szczodre
+51.1479654; 17.1580260; Letnia; 10; 55-093; Kiełczów
+51.1442093; 17.1644047; Modrzewiowa; 10; 55-093; Kiełczów
+51.1458159; 17.1575770; Ogrodowa; 10; 55-093; Kiełczów
+51.1442908; 17.1691661; Parkowa; 10; 55-093; Kiełczów
+51.1893499; 17.2758065; Parkowa; 10; 55-093; Borowa
+51.1925081; 17.1500199; Prosta; 10; 55-095; Domaszczyn
+51.1805903; 17.2039292; Rzemieślnicza; 10; 55-095; Długołęka
+51.1890428; 17.1716398; Różana; 10; 55-095; Domaszczyn
+51.1409497; 17.1586769; Sosnowa; 10; 55-093; Kiełczów
+51.1732027; 17.1917190; Stawowa; 10; 55-095; Długołęka
+51.1210066; 17.2486367; Truskawkowa; 10; 55-093; Brzezia Łąka
+51.1462288; 17.1577870; Ogrodowa; 11; 55-093; Kiełczów
+51.1440313; 17.1695364; Parkowa; 11; 55-093; Kiełczów
+51.1505341; 17.1597030; Północna; 11; 55-093; Kiełczów
+51.1894493; 17.1725945; Różana; 11; 55-095; Domaszczyn
+51.1732614; 17.1913401; Stawowa; 11; 55-095; Długołęka
+51.1868996; 17.1344956; Słoneczna; 11; 51-217; Pruszowice
+51.1461840; 17.1590433; Wiosenna; 11; 55-093; Kiełczów
+51.1431824; 17.1612792; Wrocławska; 11; 55-093; Kiełczów
+51.1450867; 17.2127542; Wrocławska; 11; 55-093; Piecowice
+51.1855466; 17.1344185; Wrocławska; 11; 51-217; Pruszowice
+51.1896847; 17.1731241; Wrocławska; 11; 55-095; Domaszczyn
+51.1275830; 17.1570271; Łąkowa; 11; 51-361; Wilczyce
+51.1949152; 17.1821688; Dębowa; 1; 55-095; Szczodre
+51.1958661; 17.1532635; Dębowa; 1; 55-095; Domaszczyn
+51.1625425; 17.1732992; Jaśminowa; 1; 55-095; Mirków
+51.1744593; 17.1706289; Jaśminowa; 1; 55-095; Długołęka
+51.1870515; 17.2754613; Jaśminowa; 1; 55-093; Borowa
+51.1366160; 17.1838558; Kamienna; 1; 55-093; Kiełczów
+51.1492346; 17.1613090; Kasztanowa; 1; 55-093; Kiełczów
+51.1920560; 17.1775471; Klonowa; 1; 55-095; Szczodre
+51.1881410; 17.1624077; Kwiatowa; 1; 55-095; Domaszczyn
+51.1911794; 17.1833861; Kwiatowa; 1; 55-095; Szczodre
+51.1489530; 17.1564928; Letnia; 1; 55-093; Kiełczów
+51.1443778; 17.1557976; Leśna; 1; 55-093; Kiełczów
+51.1859372; 17.1618860; Leśna; 1; 55-095; Domaszczyn
+51.1366710; 17.1543043; Lipowa; 1; 51-361; Wilczyce
+51.1897084; 17.1835901; Makowa; 1; 55-095; Szczodre
+51.1402284; 17.1784823; Mleczna; 1; 55-093; Kiełczów
+51.1435939; 17.1632017; Modrzewiowa; 1; 55-093; Kiełczów
+51.1919562; 17.1768222; Modrzewiowa; 1; 55-095; Szczodre
+51.1898973; 17.1798784; Narcyzowa; 1; 55-095; Szczodre
+51.1739887; 17.1991568; Nowa; 1; 55-095; Długołęka
+51.1473581; 17.1595325; Orzechowa; 1; 55-093; Kiełczów
+51.1903323; 17.1355114; Osiedlowa; 1; 51-217; Pruszowice
+51.1443744; 17.1696554; Parkowa; 1; 55-093; Kiełczów
+51.1885132; 17.2789954; Parkowa; 1; 55-093; Borowa
+51.1902752; 17.2367075; Parkowa; 1; 55-095; Byków
+51.2303076; 17.1165560; Parkowa; 1; 55-095; Siedlec
+51.1768714; 17.2052628; Rzemieślnicza; 1; 55-095; Długołęka
+51.1300938; 17.1481854; Sportowa; 1; 51-361; Wilczyce
+51.1958676; 17.1883485; Stawowa; 1; 55-095; Szczodre
+51.1229280; 17.2509471; Słoneczna; 1; 55-093; Brzezia Łąka
+51.1862374; 17.1377398; Słoneczna; 1; 51-217; Pruszowice
+51.1918965; 17.1792576; Słoneczna; 1; 55-095; Szczodre
+51.1846878; 17.1868120; Trzebnicka; 1; 55-095; Szczodre
+51.1868058; 17.1484836; Trzebnicka; 1; 51-217; Pruszowice
+51.1446785; 17.2173209; Tulipanowa; 1; 55-093; Piecowice
+51.1907186; 17.1826349; Tulipanowa; 1; 55-095; Szczodre
+51.1461964; 17.1646448; Wiśniowa; 10; 55-093; Kiełczów
+51.1439430; 17.1583785; Wrocławska; 10; 55-093; Kiełczów
+51.1859318; 17.1330543; Wrocławska; 10; 51-217; Pruszowice
+51.1909890; 17.1722456; Wrocławska; 10; 55-095; Domaszczyn
+51.1916931; 17.1757478; Zakrzowska; 10; 55-095; Szczodre
+51.1398801; 17.1585930; Borowa; 100; 51-361; Wilczyce
+51.1396646; 17.1606920; Borowa; 101; 51-361; Wilczyce
+51.1370533; 17.1880771; Wrocławska; 101a; 55-093; Kiełczów
+51.1391871; 17.1819231; Wrocławska; 102; 55-093; Kiełczów
+51.1390532; 17.1822772; Wrocławska; 106; 55-093; Kiełczów
+51.1931248; 17.2449181; Wrocławska; 107; 55-095; Byków
+51.1891138; 17.1526439; Wrocławska; 108; 55-095; Domaszczyn
+51.1977675; 17.2799757; Dębowa; 10a; 55-093; Borowa
+51.1461851; 17.1647580; Wiśniowa; 10a; 55-093; Kiełczów
+51.1917062; 17.1760911; Zakrzowska; 10a; 55-095; Szczodre
+51.1271178; 17.2100932; Świerkowa; 5; 55-093; Śliwice
+51.1293041; 17.1780366; Cyprysowa; 10e; 55-093; Kiełczów
+51.1687263; 17.2137672; Bursztynowa; 11; 55-095; Kamień
+51.1855077; 17.1635787; Fiołkowa; 11; 55-095; Domaszczyn
+51.1226870; 17.2671115; Główna; 11; 55-093; Brzezia Łąka
+51.1872860; 17.2744174; Kasztanowa; 11; 55-093; Borowa
+51.1919811; 17.1797503; Klonowa; 11; 55-095; Szczodre
+51.1422554; 17.1613249; Krótka; 11; 55-093; Kiełczów
+51.1407909; 17.1835543; Kręta; 11; 55-093; Kiełczów
+51.1487087; 17.1579086; Letnia; 11; 55-093; Kiełczów
+51.1245310; 17.2434123; Lipowa; 11; 55-093; Brzezia Łąka
+51.2336103; 17.1777704; Milicka; 11; 55-095; Łozina
+51.1699434; 17.1625875; Akacjowa; 13; 55-095; Mirków
+51.1690564; 17.1933920; Dębowa; 13; 55-095; Długołęka
+51.1226258; 17.2675850; Główna; 13; 55-093; Brzezia Łąka
+51.1257694; 17.2509278; Kasztanowa; 13; 55-093; Brzezia Łąka
+51.1901353; 17.1805855; Kwiatowa; 13; 55-095; Szczodre
+51.1924834; 17.2795925; Lipowa; 13; 55-093; Borowa
+51.1439960; 17.1695248; Parkowa; 13; 55-093; Kiełczów
+51.1393817; 17.1638879; Borowa; 111; 51-361; Wilczyce
+51.1493726; 17.1606731; Ogrodowa; 113; 55-093; Kiełczów
+51.1493412; 17.1608320; Ogrodowa; 115; 55-093; Kiełczów
+51.1393202; 17.1644851; Borowa; 117; 51-361; Wilczyce
+51.1498501; 17.1598449; Ogrodowa; 119; 55-093; Kiełczów
+51.1686707; 17.2139181; Bursztynowa; 11a; 55-095; Kamień
+51.1686359; 17.2140125; Bursztynowa; 11b; 55-095; Kamień
+51.1685784; 17.2141688; Bursztynowa; 11c; 55-095; Kamień
+51.1291167; 17.2110043; Sosnowa; 4; 55-093; Śliwice
+51.1911750; 17.1607880; Stawowa; 11e; 55-095; Domaszczyn
+51.1912382; 17.1609172; Stawowa; 11f; 55-095; Domaszczyn
+51.1290167; 17.2120143; Sosnowa; 7; 55-093; Śliwice
+51.1915450; 17.1605145; Stawowa; 11g; 55-095; Domaszczyn
+51.1910100; 17.1597718; Stawowa; 11j; 55-095; Domaszczyn
+51.1409205; 17.1675799; Agrestowa; 12; 55-093; Kiełczów
+51.1393174; 17.1690109; Bławatna; 12; 55-093; Kiełczów
+51.1231104; 17.2690089; Chmielna; 12; 55-093; Brzezia Łąka
+51.1952578; 17.1543458; Dębowa; 12; 55-095; Domaszczyn
+51.1855959; 17.2703481; Kasztanowa; 12; 55-093; Borowa
+51.1905355; 17.1808331; Kwiatowa; 12; 55-095; Szczodre
+51.1483343; 17.1578347; Letnia; 12; 55-093; Kiełczów
+51.1419451; 17.1790369; Mleczna; 12; 55-093; Kiełczów
+51.2336159; 17.1703288; Nowego Osiedla; 12; 55-095; Łozina
+51.1220405; 17.2549871; Orzechowa; 12; 55-093; Brzezia Łąka
+51.1481602; 17.1598846; Orzechowa; 12; 55-093; Kiełczów
+51.1442402; 17.1691730; Parkowa; 12; 55-093; Kiełczów
+51.1410375; 17.1825465; Polna; 12; 55-093; Kiełczów
+51.1927859; 17.1501865; Prosta; 12; 55-095; Domaszczyn
+51.1761310; 17.2007407; Robotnicza; 12; 55-095; Długołęka
+51.1446457; 17.1599482; Różana; 12; 55-093; Kiełczów
+51.1873153; 17.1312737; Słoneczna; 12; 51-217; Pruszowice
+51.1882363; 17.1513593; Trzebnicka; 12; 55-095; Domaszczyn
+51.1899313; 17.1838026; Trzebnicka; 12; 55-095; Szczodre
+51.1370921; 17.1774310; Wilczycka; 12; 55-093; Kiełczów
+51.1465436; 17.1591602; Wiosenna; 12; 55-093; Kiełczów
+51.1690489; 17.1630519; Wiśniowa; 12; 55-095; Mirków
+51.1439209; 17.1586507; Wrocławska; 12; 55-093; Kiełczów
+51.1908238; 17.1723839; Wrocławska; 12; 55-095; Domaszczyn
+51.1273117; 17.2117293; Jodłowa; 20; 55-093; Śliwice
+51.1901499; 17.1539812; Wrocławska; 120; 55-095; Domaszczyn
+51.1504000; 17.1601102; Ogrodowa; 121; 55-093; Kiełczów
+51.1236734; 17.2657317; Wrocławska; 122c; 55-093; Brzezia Łąka
+51.1385741; 17.1860648; Wrocławska; 124; 55-093; Kiełczów
+51.1379562; 17.1863287; Wrocławska; 126; 55-093; Kiełczów
+51.1950472; 17.1543497; Dębowa; 12a; 55-095; Domaszczyn
+51.1223961; 17.2648988; Główna; 12a; 55-093; Brzezia Łąka
+51.1361176; 17.1766419; Wilczycka; 12a; 55-093; Kiełczów
+51.1443100; 17.1591039; Wiśniowa; 12a; 55-093; Kiełczów
+51.1393405; 17.1634037; Dębowa; 30; 51-361; Wilczyce
+51.1220167; 17.2689893; Główna; 30; 55-093; Brzezia Łąka
+51.1451452; 17.1590408; Ogrodowa; 30; 55-093; Kiełczów
+51.1215121; 17.2565825; Orzechowa; 30; 55-093; Brzezia Łąka
+51.1437306; 17.1689948; Parkowa; 30; 55-093; Kiełczów
+51.1776857; 17.2004925; Robotnicza; 30; 55-095; Długołęka
+51.1894834; 17.1682481; Wrocławska; 30; 55-095; Domaszczyn
+51.1413748; 17.1606576; Krótka; 31; 55-093; Kiełczów
+51.1435432; 17.1693722; Parkowa; 31; 55-093; Kiełczów
+51.1387440; 17.1731650; Sportowa; 31; 55-093; Kiełczów
+51.1874463; 17.1297160; Słoneczna; 31; 51-217; Pruszowice
+51.1950067; 17.1832929; Trzebnicka; 31; 55-095; Szczodre
+51.1894203; 17.1693865; Wrocławska; 31; 55-095; Domaszczyn
+51.1446803; 17.1654390; Wiosenna; 31c; 55-093; Kiełczów
+51.1276133; 17.2118787; Jodłowa; 18; 55-093; Śliwice
+51.1268757; 17.1571332; Łąkowa; 13b; 51-361; Wilczyce
+51.2384596; 17.1866019; Klonowa; 2; 55-095; Bierzyce
+51.1407504; 17.1674661; Agrestowa; 14; 55-093; Kiełczów
+51.1952085; 17.1550008; Dębowa; 14; 55-095; Domaszczyn
+51.2022812; 17.1019383; Jarzębinowa; 14; 55-095; Pasikurowice
+51.1850233; 17.2696978; Kasztanowa; 14; 55-093; Borowa
+51.1413949; 17.1832673; Kręta; 14; 55-093; Kiełczów
+51.1904705; 17.1806152; Kwiatowa; 14; 55-095; Szczodre
+51.1482892; 17.1581537; Letnia; 14; 55-093; Kiełczów
+51.1336263; 17.1542677; Leśna; 14; 51-361; Wilczyce
+51.1905130; 17.1792292; Modrzewiowa; 14; 55-095; Szczodre
+51.2336119; 17.1702061; Nowego Osiedla; 14; 55-095; Łozina
+51.1218152; 17.2549963; Orzechowa; 14; 55-093; Brzezia Łąka
+51.1917016; 17.1370007; Osiedlowa; 14; 51-217; Pruszowice
+51.1442039; 17.1691056; Parkowa; 14; 55-093; Kiełczów
+51.2052777; 17.0987060; Rzeczna; 14; 55-095; Pasikurowice
+51.1645821; 17.1611622; Rzemieślnicza; 14; 55-095; Mirków
+51.1413484; 17.1588172; Sosnowa; 14; 55-093; Kiełczów
+51.1658399; 17.2218674; Szafirowa; 14; 55-095; Kamień
+51.1874129; 17.1307614; Słoneczna; 14; 51-217; Pruszowice
+51.1886981; 17.1519715; Trzebnicka; 14; 55-095; Domaszczyn
+51.1903102; 17.1836713; Trzebnicka; 14; 55-095; Szczodre
+51.1464867; 17.1594436; Wiosenna; 14; 55-093; Kiełczów
+51.1438864; 17.1592864; Wrocławska; 14; 55-093; Kiełczów
+51.1906191; 17.1717214; Wrocławska; 14; 55-095; Domaszczyn
+51.1319003; 17.1493004; Polna; 13; 51-361; Wilczyce
+51.1810165; 17.1927432; Ptasia; 13; 55-095; Długołęka
+51.1445847; 17.1603764; Różana; 13; 55-093; Kiełczów
+51.1873021; 17.1661483; Spacerowa; 13; 55-095; Domaszczyn
+51.1940170; 17.1577258; Stawowa; 13; 55-095; Domaszczyn
+51.1760613; 17.1930854; Szkolna; 13; 55-095; Długołęka
+51.1901459; 17.1837452; Trzebnicka; 13; 55-095; Szczodre
+51.1431177; 17.1617817; Wrocławska; 13; 55-093; Kiełczów
+51.1853721; 17.1346981; Wrocławska; 13; 51-217; Pruszowice
+51.1902538; 17.1722349; Wrocławska; 13; 55-095; Domaszczyn
+51.1766185; 17.1917956; Władysława Broniewskiego; 13; 55-095; Długołęka
+51.1451493; 17.1614725; Ładna; 13; 55-093; Kiełczów
+51.1275684; 17.1571609; Łąkowa; 13; 51-361; Wilczyce
+51.1276663; 17.2118881; Jodłowa; 16; 55-093; Śliwice
+51.2154838; 17.2283413; Polska; 42; 55-095; Dobroszów Oleśnicki
+51.1373308; 17.1896550; Wrocławska; 138a; 55-093; Kiełczów
+51.1229879; 17.2673620; Główna; 13a; 55-093; Brzezia Łąka
+51.1855016; 17.1347327; Wrocławska; 13a; 51-217; Pruszowice
+51.1272193; 17.1572499; Łąkowa; 13a; 51-361; Wilczyce
+51.1222205; 17.2658719; Główna; 14a; 55-093; Brzezia Łąka
+51.1420053; 17.1608290; Krótka; 19; 55-093; Kiełczów
+51.1899267; 17.1793016; Modrzewiowa; 19; 55-095; Szczodre
+51.1438290; 17.1694716; Parkowa; 19; 55-093; Kiełczów
+51.1697901; 17.1566180; Parkowa; 19; 55-095; Mirków
+51.1323442; 17.1497485; Polna; 19; 51-361; Wilczyce
+51.1209144; 17.2471074; Porzeczkowa; 19; 55-093; Brzezia Łąka
+51.1816408; 17.1928112; Ptasia; 19; 55-095; Długołęka
+51.1889715; 17.1723072; Różana; 19; 55-095; Domaszczyn
+51.1430134; 17.2166459; Sportowa; 19; 55-093; Piecowice
+51.1897784; 17.1511794; Trzebnicka; 19; 55-095; Domaszczyn
+51.1428751; 17.1636674; Wrocławska; 19; 55-093; Kiełczów
+51.1705696; 17.1845888; Zachodnia; 19; 55-095; Długołęka
+51.1474436; 17.1575940; Ogrodowa; 19a; 55-093; Kiełczów
+51.1417222; 17.1839864; Polna; 19a; 55-093; Kiełczów
+51.1871086; 17.1323676; Słoneczna; 19; 51-217; Pruszowice
+51.1427523; 17.1640022; Wrocławska; 19a; 55-093; Kiełczów
+51.1494271; 17.1563546; Leśna; 19b; 55-093; Kiełczów
+51.1475827; 17.1576643; Ogrodowa; 19b; 55-093; Kiełczów
+51.1425838; 17.1643506; Wrocławska; 19b; 55-093; Kiełczów
+51.1424200; 17.1667486; Wrocławska; 23; 55-093; Kiełczów
+51.1897852; 17.1705111; Wrocławska; 23; 55-095; Domaszczyn
+51.2185422; 17.2299580; Turecka; 5; 55-095; Dobroszów Oleśnicki
+51.1402881; 17.1678736; Agrestowa; 23a; 55-093; Kiełczów
+51.1867653; 17.1308750; Słoneczna; 23a; 51-217; Pruszowice
+51.1421211; 17.1653154; Wrocławska; 23a; 55-093; Kiełczów
+51.1401232; 17.1677631; Agrestowa; 23b; 55-093; Kiełczów
+51.1684183; 17.2161178; Bursztynowa; 23b; 55-095; Kamień
+51.1401424; 17.1676902; Agrestowa; 23c; 55-093; Kiełczów
+51.1683993; 17.2162465; Bursztynowa; 23c; 55-095; Kamień
+51.1319475; 17.1493369; Polna; 15a; 51-361; Wilczyce
+51.1943792; 17.1566518; Stawowa; 15a; 55-095; Domaszczyn
+51.1430861; 17.1623705; Wrocławska; 15a; 55-093; Kiełczów
+51.1853681; 17.1350474; Wrocławska; 15a; 51-217; Pruszowice
+51.1212678; 17.2498172; Truskawkowa; 15D; 55-093; Brzezia Łąka
+51.1214455; 17.2498278; Truskawkowa; 15E; 55-093; Brzezia Łąka
+51.1207999; 17.2498355; Truskawkowa; 15I; 55-093; Brzezia Łąka
+51.1421865; 17.1748693; Akacjowa; 16; 55-093; Kiełczów
+51.1615650; 17.1726395; Jaśminowa; 16; 55-095; Mirków
+51.1211943; 17.2479286; Kręta; 16; 55-093; Brzezia Łąka
+51.1903782; 17.1803678; Kwiatowa; 16; 55-095; Szczodre
+51.2347058; 17.1817985; Milicka; 16; 55-095; Łozina
+51.1904727; 17.1797608; Modrzewiowa; 16; 55-095; Szczodre
+51.2303863; 17.1781681; Oleśnicka; 16; 55-095; Łozina
+51.1918570; 17.1370985; Osiedlowa; 16; 51-217; Pruszowice
+51.1441576; 17.1691484; Parkowa; 16; 55-093; Kiełczów
+51.2051738; 17.0986506; Rzeczna; 16; 55-095; Pasikurowice
+51.1646858; 17.1613687; Rzemieślnicza; 16; 55-095; Mirków
+51.1414610; 17.1591426; Sosnowa; 16; 55-093; Kiełczów
+51.1420676; 17.2157099; Sportowa; 16; 55-093; Piecowice
+51.1876688; 17.1303989; Słoneczna; 16; 51-217; Pruszowice
+51.1905821; 17.1835811; Trzebnicka; 16; 55-095; Szczodre
+51.1215804; 17.1553306; Wilczycka; 16; 51-361; Wilczyce
+51.1463908; 17.1599680; Wiosenna; 16; 55-093; Kiełczów
+51.1438711; 17.1612082; Wrocławska; 16; 55-093; Kiełczów
+51.1851306; 17.2686300; Kasztanowa; 16a; 55-093; Borowa
+51.1475065; 17.1583993; Ogrodowa; 16a; 55-093; Kiełczów
+51.1658381; 17.2220108; Szafirowa; 16a; 55-095; Kamień
+51.2342216; 17.1730008; Trzebnicka; 16a; 55-095; Łozina
+51.1675486; 17.2165641; Bursztynowa; 25; 55-095; Kamień
+51.1225478; 17.2700440; Główna; 25; 55-093; Brzezia Łąka
+51.1862192; 17.2723925; Kasztanowa; 25; 55-093; Borowa
+51.1418904; 17.1618275; Krótka; 25; 55-093; Kiełczów
+51.1436694; 17.1694180; Parkowa; 25; 55-093; Kiełczów
+51.1877248; 17.1680789; Spacerowa; 25; 55-095; Domaszczyn
+51.1388183; 17.1733177; Sportowa; 25; 55-093; Kiełczów
+51.1871351; 17.1304727; Słoneczna; 25; 51-217; Pruszowice
+51.1693785; 17.1618350; Wiśniowa; 25; 55-095; Mirków
+51.1424513; 17.1669176; Wrocławska; 25; 55-093; Kiełczów
+51.1896711; 17.1701605; Wrocławska; 25; 55-095; Domaszczyn
+51.1752790; 17.1968637; Słoneczna; 25a; 55-095; Długołęka
+51.1856240; 17.2236820; Wrocławska; 25d; 55-095; Byków
+51.1220649; 17.2683684; Główna; 26; 55-093; Brzezia Łąka
+51.2340809; 17.1739448; Trzebnicka; 16c; 55-095; Łozina
+51.1887146; 17.2829014; Akacjowa; 17; 55-093; Borowa
+51.1685110; 17.1935270; Dębowa; 17; 55-095; Długołęka
+51.1225621; 17.2684963; Główna; 17; 55-093; Brzezia Łąka
+51.1868310; 17.2734815; Kasztanowa; 17; 55-093; Borowa
+51.1420253; 17.1606879; Krótka; 17; 55-093; Kiełczów
+51.1903143; 17.1800947; Kwiatowa; 17; 55-095; Szczodre
+51.1485690; 17.1586761; Letnia; 17; 55-093; Kiełczów
+51.1333534; 17.1548900; Leśna; 17; 51-361; Wilczyce
+51.1900880; 17.1785358; Modrzewiowa; 17; 55-095; Szczodre
+51.1477911; 17.1585515; Ogrodowa; 17; 55-093; Kiełczów
+51.1438756; 17.1694846; Parkowa; 17; 55-093; Kiełczów
+51.1875107; 17.1669392; Spacerowa; 17; 55-095; Domaszczyn
+51.1907731; 17.1834878; Trzebnicka; 17; 55-095; Szczodre
+51.1692418; 17.1626509; Wiśniowa; 17; 55-095; Mirków
+51.1430352; 17.1626276; Wrocławska; 17; 55-093; Kiełczów
+51.1900944; 17.1716350; Wrocławska; 17; 55-095; Domaszczyn
+51.1707827; 17.1846937; Zachodnia; 17; 55-095; Długołęka
+51.1293164; 17.2122265; Wrocławska; 12; 55-093; Śliwice
+51.1480131; 17.1586653; Ogrodowa; 17a; 55-093; Kiełczów
+51.1293101; 17.2118743; Wrocławska; 10; 55-093; Śliwice
+51.1481902; 17.1587221; Ogrodowa; 17b; 55-093; Kiełczów
+51.1291491; 17.2128651; Wrocławska; 8; 55-093; Śliwice
+51.1484898; 17.1589047; Letnia; 17c; 55-093; Kiełczów
+51.1294120; 17.2111001; Wrocławska; 6; 55-093; Śliwice
+51.1316969; 17.1524566; Familijna; 18; 51-361; Wilczyce
+51.1602875; 17.1664739; Kiełczowska; 18; 55-095; Mirków
+51.1264546; 17.1549447; Klonowa; 18; 51-361; Wilczyce
+51.2346026; 17.1819069; Milicka; 18; 55-095; Łozina
+51.1900185; 17.1790162; Modrzewiowa; 18; 55-095; Szczodre
+51.1450001; 17.1582707; Ogrodowa; 18; 55-093; Kiełczów
+51.1886500; 17.1695304; Ogrodowa; 18; 55-095; Domaszczyn
+51.2303390; 17.1782595; Oleśnicka; 18; 55-095; Łozina
+51.1214308; 17.2549769; Orzechowa; 18; 55-093; Brzezia Łąka
+51.1920453; 17.1371725; Osiedlowa; 18; 51-217; Pruszowice
+51.1440912; 17.1691171; Parkowa; 18; 55-093; Kiełczów
+51.1647501; 17.1613900; Rzemieślnicza; 18; 55-095; Mirków
+51.1416636; 17.1588648; Sosnowa; 18; 55-093; Kiełczów
+51.1892397; 17.1515334; Trzebnicka; 18; 55-095; Domaszczyn
+51.1910323; 17.1834563; Trzebnicka; 18; 55-095; Szczodre
+51.1433179; 17.1628835; Wrocławska; 18; 55-093; Kiełczów
+51.1851760; 17.1341960; Wrocławska; 18; 51-217; Pruszowice
+51.1909001; 17.1687737; Wrocławska; 18; 55-095; Domaszczyn
+51.1490831; 17.1583697; Ogrodowa; 18a; 55-093; Kiełczów
+51.1417175; 17.1588914; Sosnowa; 18a; 55-093; Kiełczów
+51.1891558; 17.1518261; Trzebnicka; 18a; 55-095; Domaszczyn
+51.1434866; 17.1625199; Wrocławska; 18a; 55-093; Kiełczów
+51.1771884; 17.1888727; Wrocławska; 18a; 55-095; Długołęka
+51.1435149; 17.1622076; Wrocławska; 18b; 55-093; Kiełczów
+51.1435704; 17.1618693; Wrocławska; 18c; 55-093; Kiełczów
+51.1435598; 17.1615925; Wrocławska; 18d; 55-093; Kiełczów
+51.1435784; 17.1613365; Wrocławska; 18e; 55-093; Kiełczów
+51.1436182; 17.1610777; Wrocławska; 18f; 55-093; Kiełczów
+51.1325039; 17.1517445; Borowa; 19; 51-361; Wilczyce
+51.1683835; 17.1936685; Dębowa; 19; 55-095; Długołęka
+51.1225134; 17.2690362; Główna; 19; 55-093; Brzezia Łąka
+51.1466648; 17.1604018; Kasztanowa; 19; 55-093; Kiełczów
+51.1867353; 17.2733010; Kasztanowa; 19; 55-093; Borowa
+51.1959287; 17.2856780; Klonowa; 19; 55-093; Borowa
+51.1866636; 17.1634777; Spacerowa; 1a; 55-095; Domaszczyn
+51.1300098; 17.1481374; Sportowa; 1a; 51-361; Wilczyce
+51.1432547; 17.1593943; Wrocławska; 1a; 55-093; Kiełczów
+51.1816526; 17.2054108; Wrocławska; 1a; 55-095; Długołęka
+51.1870376; 17.1343430; Słoneczna; 13; 51-217; Pruszowice
+51.1723780; 17.1845486; Zachodnia; 1a; 55-095; Długołęka
+51.1427960; 17.1622331; Krótka; 1b; 55-093; Kiełczów
+51.1226831; 17.1557774; Wilczycka; 1b; 51-361; Wilczyce
+51.1462295; 17.1568775; Wiosenna; 1b; 55-093; Kiełczów
+51.1735243; 17.1928481; Władysława Broniewskiego; 1b; 55-095; Długołęka
+51.1444528; 17.1569014; Ogrodowa; 2; 55-093; Kiełczów
+51.1470781; 17.1594021; Orzechowa; 2; 55-093; Kiełczów
+51.1445015; 17.1692435; Parkowa; 2; 55-093; Kiełczów
+51.1876437; 17.1340921; Parkowa; 2; 51-217; Pruszowice
+51.1411257; 17.1806640; Polna; 2; 55-093; Kiełczów
+51.1508398; 17.1565761; Północna; 2; 55-093; Kiełczów
+51.1614960; 17.1735291; Rumiankowa; 2; 55-095; Mirków
+51.1628083; 17.1580185; Rzemieślnicza; 2; 55-095; Mirków
+51.1772866; 17.2051489; Rzemieślnicza; 2; 55-095; Długołęka
+51.1897804; 17.1711843; Różana; 2; 55-095; Domaszczyn
+51.1403226; 17.1585971; Sosnowa; 2; 55-093; Kiełczów
+51.1863757; 17.1626003; Spacerowa; 2; 55-095; Domaszczyn
+51.1927480; 17.1861355; Spacerowa; 2; 55-095; Szczodre
+51.1633247; 17.1562948; Sportowa; 2; 55-095; Mirków
+51.1886209; 17.1647203; Stawowa; 2; 55-095; Domaszczyn
+51.1956889; 17.1885177; Stawowa; 2; 55-095; Szczodre
+51.1920151; 17.1788717; Słoneczna; 2; 55-095; Szczodre
+51.1287134; 17.1521763; Topolowa; 2; 51-361; Wilczyce
+51.1867014; 17.1483312; Trzebnicka; 2; 51-217; Pruszowice
+51.1884497; 17.1680440; Wierzbowa; 2; 55-095; Domaszczyn
+51.1442620; 17.1573668; Wrocławska; 2; 55-093; Kiełczów
+51.1404577; 17.1789030; Wąska; 2; 55-093; Kiełczów
+51.1911589; 17.1743851; Zakrzowska; 2; 55-095; Szczodre
+51.1910441; 17.1713371; Zamkowa; 2; 55-095; Domaszczyn
+51.1385600; 17.1741655; Zielona; 2; 55-093; Kiełczów
+51.1960497; 17.1879593; Świerkowa; 2; 55-095; Szczodre
+51.1844670; 17.2687947; Kasztanowa; 20; 55-093; Borowa
+51.1884030; 17.1697362; Ogrodowa; 20; 55-095; Domaszczyn
+51.1440458; 17.1691000; Parkowa; 20; 55-093; Kiełczów
+51.1936951; 17.1507962; Prosta; 20; 55-095; Domaszczyn
+51.1212249; 17.2506219; Słoneczna; 20; 55-093; Brzezia Łąka
+51.1876957; 17.1297948; Słoneczna; 20; 51-217; Pruszowice
+51.1895241; 17.1516369; Trzebnicka; 20; 55-095; Domaszczyn
+51.1213897; 17.1562367; Wilczycka; 20; 51-361; Wilczyce
+51.1432045; 17.1636888; Wrocławska; 20; 55-093; Kiełczów
+51.1900023; 17.1690726; Wrocławska; 20; 55-095; Domaszczyn
+51.1421665; 17.1646103; Wrocławska; 21a; 55-093; Kiełczów
+51.1425910; 17.1647692; Wrocławska; 21b; 55-093; Kiełczów
+51.1424522; 17.1655098; Wrocławska; 21c; 55-093; Kiełczów
+51.1443855; 17.1583609; Ogrodowa; 22; 55-093; Kiełczów
+51.1208322; 17.2549158; Orzechowa; 22; 55-093; Brzezia Łąka
+51.1439983; 17.1690642; Parkowa; 22; 55-093; Kiełczów
+51.1366624; 17.1842450; Południowa; 22; 55-093; Kiełczów
+51.1774130; 17.2006408; Robotnicza; 22; 55-095; Długołęka
+51.1419695; 17.1593111; Sosnowa; 22; 55-093; Kiełczów
+51.1402869; 17.2147688; Sportowa; 22; 55-093; Piecowice
+51.1209524; 17.2506081; Słoneczna; 22; 55-093; Brzezia Łąka
+51.1896152; 17.1516762; Trzebnicka; 22; 55-095; Domaszczyn
+51.1431152; 17.1652320; Wrocławska; 22; 55-093; Kiełczów
+51.1898038; 17.1693009; Wrocławska; 22; 55-095; Domaszczyn
+51.2185920; 17.2312089; Polska; 22; 55-095; Dobroszów Oleśnicki
+51.1211419; 17.2667155; Główna; 22a; 55-093; Brzezia Łąka
+51.1847050; 17.2678900; Kasztanowa; 22a; 55-093; Borowa
+51.1727134; 17.1951464; Wiejska; 22a; 55-095; Długołęka
+51.1303939; 17.2137812; Dębowa; 5; 55-093; Śliwice
+51.1403062; 17.1677958; Agrestowa; 23; 55-093; Kiełczów
+51.1226136; 17.2697266; Główna; 23; 55-093; Brzezia Łąka
+51.1863994; 17.2728045; Kasztanowa; 23; 55-093; Borowa
+51.1967630; 17.2870391; Klonowa; 23; 55-093; Borowa
+51.1419206; 17.1616148; Krótka; 23; 55-093; Kiełczów
+51.1902824; 17.2288063; Ogrodowa; 23; 55-095; Byków
+51.1437477; 17.1694498; Parkowa; 23; 55-093; Kiełczów
+51.1204966; 17.2470918; Porzeczkowa; 23; 55-093; Brzezia Łąka
+51.1388006; 17.1733951; Sportowa; 23; 55-093; Kiełczów
+51.1870355; 17.1310477; Słoneczna; 23; 51-217; Pruszowice
+51.1455345; 17.1627536; Wiosenna; 23; 55-093; Kiełczów
+51.1693477; 17.1620131; Wiśniowa; 23; 55-095; Mirków
+51.1249447; 17.1496515; Dworska; 24; 51-361; Wilczyce
+51.1219928; 17.2679461; Główna; 24; 55-093; Brzezia Łąka
+51.1907248; 17.2796572; Lipowa; 24; 55-093; Borowa
+51.1445497; 17.1588630; Ogrodowa; 24; 55-093; Kiełczów
+51.1210984; 17.2555254; Orzechowa; 24; 55-093; Brzezia Łąka
+51.1439576; 17.1690716; Parkowa; 24; 55-093; Kiełczów
+51.1774298; 17.2007879; Robotnicza; 24; 55-095; Długołęka
+51.1422552; 17.1591852; Sosnowa; 24; 55-093; Kiełczów
+51.1464697; 17.1610757; Wiosenna; 24; 55-093; Kiełczów
+51.1692512; 17.1613357; Wiśniowa; 24; 55-095; Mirków
+51.1429154; 17.1653295; Wrocławska; 24; 55-093; Kiełczów
+51.1482593; 17.1674830; Bukowa; 24a; 55-093; Kiełczów
+51.1845257; 17.2676647; Kasztanowa; 24a; 55-093; Borowa
+51.1504378; 17.1569756; Leśna; 26; 55-093; Kiełczów
+51.1904593; 17.2791190; Lipowa; 26; 55-093; Borowa
+51.1447663; 17.1588794; Ogrodowa; 26; 55-093; Kiełczów
+51.1438668; 17.1690432; Parkowa; 26; 55-093; Kiełczów
+51.1775554; 17.2005612; Robotnicza; 26; 55-095; Długołęka
+51.1423180; 17.1597723; Sosnowa; 26; 55-093; Kiełczów
+51.1906156; 17.1521505; Trzebnicka; 26; 55-095; Domaszczyn
+51.1467050; 17.1612001; Wiosenna; 26; 55-093; Kiełczów
+51.1296500; 17.1554702; Wrocławska; 26; 51-361; Wilczyce
+51.1897606; 17.1687914; Wrocławska; 26a; 55-095; Domaszczyn
+51.2274286; 17.1693683; Wrocławska; 26; 55-095; Łozina
+51.1297310; 17.1554463; Wrocławska; 26a; 51-361; Wilczyce
+51.1904868; 17.1527712; Trzebnicka; 26b; 55-095; Domaszczyn
+51.1414671; 17.1651182; Wrocławska; 26b; 55-093; Kiełczów
+51.1860490; 17.2720949; Kasztanowa; 27; 55-093; Borowa
+51.1503349; 17.1566176; Leśna; 27; 55-093; Kiełczów
+51.1436277; 17.1693997; Parkowa; 27; 55-093; Kiełczów
+51.1200357; 17.2471204; Porzeczkowa; 27; 55-093; Brzezia Łąka
+51.1363231; 17.1840631; Południowa; 27; 55-093; Kiełczów
+51.1388365; 17.1732469; Sportowa; 27; 55-093; Kiełczów
+51.1454416; 17.1634733; Wiosenna; 27; 55-093; Kiełczów
+51.1694874; 17.1616844; Wiśniowa; 27; 55-095; Mirków
+51.1423639; 17.1677983; Wrocławska; 27; 55-093; Kiełczów
+51.1277170; 17.2155118; Wrocławska; 28; 55-093; Śliwice
+51.1276964; 17.2156172; Wrocławska; 30; 55-093; Śliwice
+51.1280671; 17.2160934; Wrocławska; 41; 55-093; Śliwice
+51.1837236; 17.2674789; Kasztanowa; 28; 55-093; Borowa
+51.1500719; 17.1565663; Leśna; 28; 55-093; Kiełczów
+51.1449905; 17.1590160; Ogrodowa; 28; 55-093; Kiełczów
+51.1437910; 17.1690103; Parkowa; 28; 55-093; Kiełczów
+51.1418027; 17.1860582; Polna; 28; 55-093; Kiełczów
+51.1775723; 17.2007082; Robotnicza; 28; 55-095; Długołęka
+51.1857313; 17.1455168; Trzebnicka; 28; 51-217; Pruszowice
+51.1908177; 17.1521547; Trzebnicka; 28; 55-095; Domaszczyn
+51.1727877; 17.1908833; Wiejska; 28; 55-095; Długołęka
+51.1469565; 17.1612359; Wiosenna; 28; 55-093; Kiełczów
+51.1896812; 17.1684745; Wrocławska; 28; 55-095; Domaszczyn
+51.1408194; 17.1653624; Agrestowa; 39; 55-093; Kiełczów
+51.1431781; 17.1692471; Parkowa; 39; 55-093; Kiełczów
+51.1385423; 17.1730287; Sportowa; 39; 55-093; Kiełczów
+51.1880021; 17.1272317; Słoneczna; 39; 51-217; Pruszowice
+51.1914552; 17.1514004; Trzebnicka; 39; 55-095; Domaszczyn
+51.1954574; 17.1843346; Trzebnicka; 39; 55-095; Szczodre
+51.1237360; 17.2495325; Wrocławska; 39; 55-093; Brzezia Łąka
+51.1416507; 17.1703916; Wrocławska; 39; 55-093; Kiełczów
+51.1885566; 17.1673754; Wrocławska; 39; 55-095; Domaszczyn
+51.1414994; 17.1706965; Wrocławska; 39a; 55-093; Kiełczów
+51.1285223; 17.1542026; Dworska; 3a; 51-361; Wilczyce
+51.1489363; 17.1565911; Letnia; 3a; 55-093; Kiełczów
+51.1881949; 17.1333953; Parkowa; 3a; 51-217; Pruszowice
+51.1394070; 17.1778324; Wilczycka; 3a; 55-093; Kiełczów
+51.1284650; 17.1541990; Dworska; 3b; 51-361; Wilczyce
+51.1488760; 17.1569036; Letnia; 3b; 55-093; Kiełczów
+51.1392136; 17.1781370; Wilczycka; 3c; 55-093; Kiełczów
+51.1400228; 17.1633973; Bławatna; 29; 55-093; Kiełczów
+51.1224110; 17.2709293; Główna; 29; 55-093; Brzezia Łąka
+51.1415895; 17.1597598; Krótka; 29; 55-093; Kiełczów
+51.1498577; 17.1564662; Leśna; 29; 55-093; Kiełczów
+51.1435885; 17.1693823; Parkowa; 29; 55-093; Kiełczów
+51.1388550; 17.1731699; Sportowa; 29; 55-093; Kiełczów
+51.1948400; 17.1829442; Trzebnicka; 29; 55-095; Szczodre
+51.1726782; 17.1908809; Wiejska; 29; 55-095; Długołęka
+51.1453995; 17.1639038; Wiosenna; 29; 55-093; Kiełczów
+51.1895292; 17.1697037; Wrocławska; 29; 55-095; Domaszczyn
+51.1422847; 17.1686029; Wrocławska; 29a; 55-093; Kiełczów
+51.1223502; 17.2625173; Główna; 2A; 55-093; Brzezia Łąka
+51.1416511; 17.2130955; Fiołkowa; 2a; 55-093; Piecowice
+51.1862424; 17.1626945; Fiołkowa; 2a; 55-095; Domaszczyn
+51.1486587; 17.1564526; Letnia; 2a; 55-093; Kiełczów
+51.1445744; 17.1556201; Leśna; 2a; 55-093; Kiełczów
+51.1751491; 17.2037536; Makowa; 2a; 55-095; Długołęka
+51.1424165; 17.1624823; Krótka; 2b; 55-093; Kiełczów
+51.1419274; 17.1785251; Mleczna; 2b; 55-093; Kiełczów
+51.1444980; 17.1576166; Ogrodowa; 2b; 55-093; Kiełczów
+51.1422487; 17.1624830; Krótka; 2c; 55-093; Kiełczów
+51.1422758; 17.1786230; Mleczna; 2d; 55-093; Kiełczów
+51.1424584; 17.1786668; Mleczna; 2e; 55-093; Kiełczów
+51.1421116; 17.1634843; Krótka; 2f; 55-093; Kiełczów
+51.1357339; 17.1541837; Akacjowa; 3; 51-361; Wilczyce
+51.1916489; 17.1799166; Bratkowa; 3; 55-095; Szczodre
+51.1956055; 17.1540639; Dębowa; 3; 55-095; Domaszczyn
+51.1861200; 17.1638422; Fiołkowa; 3; 55-095; Domaszczyn
+51.1228870; 17.2653962; Główna; 3; 55-093; Brzezia Łąka
+51.1836439; 17.1872125; Jana Kochanowskiego; 3; 55-095; Długołęka
+51.1928847; 17.2804427; Jaworowa; 3; 55-093; Borowa
+51.1920635; 17.1777796; Klonowa; 3; 55-095; Szczodre
+51.1907704; 17.1823273; Kwiatowa; 3; 55-095; Szczodre
+51.1899888; 17.1821744; Liliowa; 3; 55-095; Szczodre
+51.1895811; 17.1832031; Makowa; 3; 55-095; Szczodre
+51.1438219; 17.1633344; Modrzewiowa; 3; 55-093; Kiełczów
+51.1915754; 17.1775784; Modrzewiowa; 3; 55-095; Szczodre
+51.1472931; 17.1598283; Orzechowa; 3; 55-093; Kiełczów
+51.1442993; 17.1696274; Parkowa; 3; 55-093; Kiełczów
+51.1879971; 17.1336008; Parkowa; 3; 51-217; Pruszowice
+51.1766787; 17.2043548; Polna; 3; 55-095; Długołęka
+51.1896684; 17.1720836; Różana; 3; 55-095; Domaszczyn
+51.1867491; 17.1637743; Spacerowa; 3; 55-095; Domaszczyn
+51.1927808; 17.1862630; Spacerowa; 3; 55-095; Szczodre
+51.1636138; 17.1557656; Sportowa; 3; 55-095; Mirków
+51.1955432; 17.1884704; Stawowa; 3; 55-095; Szczodre
+51.1862294; 17.1372340; Słoneczna; 3; 51-217; Pruszowice
+51.1916615; 17.1792485; Słoneczna; 3; 55-095; Szczodre
+51.1801752; 17.1916213; Słowicza; 3; 55-095; Długołęka
+51.1288784; 17.1525844; Topolowa; 3; 51-361; Wilczyce
+51.1865952; 17.1481873; Trzebnicka; 3; 51-217; Pruszowice
+51.1877449; 17.1509532; Trzebnicka; 3; 55-095; Domaszczyn
+51.1905631; 17.1827787; Tulipanowa; 3; 55-095; Szczodre
+51.1885161; 17.1687182; Wierzbowa; 3; 55-095; Domaszczyn
+51.1465069; 17.1575246; Wiosenna; 3; 55-093; Kiełczów
+51.1433723; 17.1596722; Wrocławska; 3; 55-093; Kiełczów
+51.1867295; 17.1340248; Wrocławska; 3; 51-217; Pruszowice
+51.1904672; 17.1725940; Wrocławska; 3; 55-095; Domaszczyn
+51.2320072; 17.1745985; Wrocławska; 3; 55-095; Łozina
+51.1443181; 17.1605306; Ładna; 3; 55-093; Kiełczów
+51.1958126; 17.1875916; Świerkowa; 3; 55-095; Szczodre
+51.1241180; 17.2503664; Kasztanowa; 4; 55-093; Brzezia Łąka
+51.1419389; 17.1625407; Krótka; 4; 55-093; Kiełczów
+51.1908674; 17.1817602; Kwiatowa; 4; 55-095; Szczodre
+51.1485026; 17.1573663; Letnia; 4; 55-093; Kiełczów
+51.1993638; 17.1894298; Leśna; 4; 55-095; Szczodre
+51.1901798; 17.1815973; Liliowa; 4; 55-095; Szczodre
+51.1308285; 17.1699780; Miodowa; 4; 55-093; Kiełczów
+51.1437290; 17.1638948; Modrzewiowa; 4; 55-093; Kiełczów
+51.1915073; 17.1776483; Modrzewiowa; 4; 55-095; Szczodre
+51.1745721; 17.1718253; Myśliwska; 4; 55-095; Długołęka
+51.1298329; 17.1566555; Olchowa; 4; 51-361; Wilczyce
+51.1470142; 17.1596819; Orzechowa; 4; 55-093; Kiełczów
+51.1925908; 17.2776942; Orzechowa; 4; 55-093; Borowa
+51.1444551; 17.1692413; Parkowa; 4; 55-093; Kiełczów
+51.1411736; 17.1811086; Polna; 4; 55-093; Kiełczów
+51.1509632; 17.1575156; Północna; 4; 55-093; Kiełczów
+51.1781108; 17.2048072; Rzemieślnicza; 4; 55-095; Długołęka
+51.1896406; 17.1712901; Różana; 4; 55-095; Domaszczyn
+51.1951695; 17.2045387; Spacerowa; 4; 55-095; Szczodre
+51.1235755; 17.2419645; Spokojna; 4; 55-093; Brzezia Łąka
+51.1637418; 17.1555629; Sportowa; 4; 55-095; Mirków
+51.1892117; 17.1635670; Stawowa; 4; 55-095; Domaszczyn
+51.1953885; 17.1879864; Stawowa; 4; 55-095; Szczodre
+51.1227447; 17.2504697; Słoneczna; 4; 55-093; Brzezia Łąka
+51.1874143; 17.1340079; Słoneczna; 4; 51-217; Pruszowice
+51.1916540; 17.1787649; Słoneczna; 4; 55-095; Szczodre
+51.1906318; 17.1829873; Tulipanowa; 4; 55-095; Szczodre
+51.1882181; 17.1682462; Wierzbowa; 4; 55-095; Domaszczyn
+51.1468545; 17.1570760; Wiosenna; 4; 55-093; Kiełczów
+51.1459148; 17.1647228; Wiśniowa; 4; 55-093; Kiełczów
+51.1440597; 17.1575882; Wrocławska; 4; 55-093; Kiełczów
+51.1864627; 17.1333452; Wrocławska; 4; 51-217; Pruszowice
+51.1916496; 17.1718490; Wrocławska; 4; 55-095; Domaszczyn
+51.1740467; 17.2017945; Wschodnia; 4; 55-095; Długołęka
+51.1911466; 17.1747536; Zakrzowska; 4; 55-095; Szczodre
+51.1380122; 17.1738491; Zielona; 4; 55-093; Kiełczów
+51.1761418; 17.1967839; Zielona; 4; 55-095; Długołęka
+51.1916548; 17.2829024; Świerkowa; 4; 55-093; Borowa
+51.1429959; 17.1681666; Wrocławska; 36; 55-093; Kiełczów
+51.1314178; 17.1664619; Wrocławska; 36f; 51-361; Wilczyce
+51.1425457; 17.1881863; Polna; 36g; 55-093; Kiełczów
+51.1314578; 17.1666073; Wrocławska; 36g; 51-361; Wilczyce
+51.1314908; 17.1667221; Wrocławska; 36h; 51-361; Wilczyce
+51.1315142; 17.1668254; Wrocławska; 36i; 51-361; Wilczyce
+51.1315373; 17.1669607; Wrocławska; 36j; 51-361; Wilczyce
+51.1315766; 17.1671101; Wrocławska; 36k; 51-361; Wilczyce
+51.1407289; 17.1656580; Agrestowa; 37; 55-093; Kiełczów
+51.1416222; 17.1778998; Akacjowa; 37; 55-093; Kiełczów
+51.2331160; 17.1661113; Nowego Osiedla; 37; 55-095; Łozina
+51.1432469; 17.1692752; Parkowa; 37; 55-093; Kiełczów
+51.1881431; 17.1728636; Różana; 37; 55-095; Domaszczyn
+51.1385999; 17.1730612; Sportowa; 37; 55-093; Kiełczów
+51.1912513; 17.1513411; Trzebnicka; 37; 55-095; Domaszczyn
+51.1953859; 17.1841427; Trzebnicka; 37; 55-095; Szczodre
+51.1237303; 17.2493658; Wrocławska; 37; 55-093; Brzezia Łąka
+51.1888617; 17.1679359; Wrocławska; 37; 55-095; Domaszczyn
+51.1416309; 17.1781776; Akacjowa; 37a; 55-093; Kiełczów
+51.1885867; 17.1675762; Wrocławska; 37a; 55-095; Domaszczyn
+51.1947345; 17.2838802; Klonowa; 32; 55-093; Borowa
+51.1453144; 17.1591547; Ogrodowa; 32; 55-093; Kiełczów
+51.1436600; 17.1689776; Parkowa; 32; 55-093; Kiełczów
+51.1928462; 17.1497400; Prosta; 32; 55-095; Domaszczyn
+51.1777025; 17.2006396; Robotnicza; 32; 55-095; Długołęka
+51.1948061; 17.1843137; Trzebnicka; 32; 55-095; Szczodre
+51.1893044; 17.1680071; Wrocławska; 32; 55-095; Domaszczyn
+51.1453740; 17.1591873; Ogrodowa; 32a; 55-093; Kiełczów
+51.1887254; 17.2799298; Lipowa; 33; 55-093; Borowa
+51.1829720; 17.1926290; Ptasia; 33; 55-095; Długołęka
+51.1386959; 17.1731274; Sportowa; 33; 55-093; Kiełczów
+51.1874943; 17.1292288; Słoneczna; 33; 51-217; Pruszowice
+51.1951479; 17.1836878; Trzebnicka; 33; 55-095; Szczodre
+51.1892470; 17.1688821; Wrocławska; 33; 55-095; Domaszczyn
+51.1954000; 17.1834556; Trzebnicka; 33a; 55-095; Szczodre
+51.1219354; 17.2697202; Główna; 34; 55-093; Brzezia Łąka
+51.1592367; 17.1724083; Bławatna; 43; 55-095; Mirków
+51.1498388; 17.1573356; Leśna; 43; 55-093; Kiełczów
+51.1430426; 17.1692055; Parkowa; 43; 55-093; Kiełczów
+51.1883312; 17.1252609; Słoneczna; 43; 51-217; Pruszowice
+51.1957063; 17.1850797; Trzebnicka; 43; 55-095; Szczodre
+51.1237960; 17.2503761; Wrocławska; 43; 55-093; Brzezia Łąka
+51.1882376; 17.1667878; Wrocławska; 43; 55-095; Domaszczyn
+51.1417259; 17.1796258; Akacjowa; 43a; 55-093; Kiełczów
+51.1882525; 17.1260197; Słoneczna; 43a; 51-217; Pruszowice
+51.1959642; 17.1847950; Trzebnicka; 43a; 55-095; Szczodre
+51.1496689; 17.1572246; Leśna; 44; 55-093; Kiełczów
+51.1935398; 17.1493080; Prosta; 44; 55-095; Domaszczyn
+51.1232546; 17.2485097; Wrocławska; 44; 55-093; Brzezia Łąka
+51.1787732; 17.1999536; Robotnicza; 44a; 55-095; Długołęka
+51.1495075; 17.1570116; Leśna; 45; 55-093; Kiełczów
+51.1429530; 17.1691702; Parkowa; 45; 55-093; Kiełczów
+51.1833911; 17.1942615; Ptasia; 45; 55-095; Długołęka
+51.1882117; 17.1247604; Słoneczna; 45; 51-217; Pruszowice
+51.1960477; 17.1854654; Trzebnicka; 45; 55-095; Szczodre
+51.1881042; 17.1660062; Wrocławska; 45; 55-095; Domaszczyn
+51.1303804; 17.1881864; Hebanowa; 34; 55-093; Kiełczów
+51.1435655; 17.1689474; Parkowa; 34; 55-093; Kiełczów
+51.1926893; 17.1495596; Prosta; 34; 55-095; Domaszczyn
+51.1778332; 17.2004902; Robotnicza; 34; 55-095; Długołęka
+51.1916148; 17.1525484; Trzebnicka; 34; 55-095; Domaszczyn
+51.1946571; 17.1848696; Trzebnicka; 34; 55-095; Szczodre
+51.1231904; 17.2471575; Wrocławska; 34; 55-093; Brzezia Łąka
+51.1428103; 17.1679135; Wrocławska; 34; 55-093; Kiełczów
+51.1890770; 17.1676731; Wrocławska; 34; 55-095; Domaszczyn
+51.1271609; 17.2121386; Jodłowa; 17; 55-093; Śliwice
+51.1269442; 17.2121789; Jodłowa; 19; 55-093; Śliwice
+51.1363484; 17.1884832; Południowa; 34c; 55-093; Kiełczów

@@ -7,6 +7,7 @@ using Eider_Rider.Core.Reservations.Results;
 using Eider_Rider.Persistence.Enums;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
+using NetTopologySuite;
 using NetTopologySuite.Geometries;
 
 namespace Eider_Rider.Api.Controllers;
@@ -21,6 +22,8 @@ public static class ReservationController
 
         group.MapGet("/get/{routeId:Guid}", GetReservationByRouteIdAsync)
             .RequireAuthorization(PolicyNames.Driver);
+        group.MapGet("/mine", GetMyReservationsAsync)
+            .RequireAuthorization(PolicyNames.Passenger);
 
         group.MapPost("/create", CreateReservationAsync)
             .RequireAuthorization(PolicyNames.Passenger);
@@ -43,16 +46,31 @@ public static class ReservationController
         
         return TypedResults.Ok(result);
     }
+    
+    private static async Task<Ok<IEnumerable<ReservationDto>>> GetMyReservationsAsync(
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, [FromServices] IMediator mediator, 
+        CancellationToken ct)
+    {
+        var passengerId = authorizedUserProvider.GetCurrentUserId();
+        
+        var result = await mediator.Send(new GetReservationsByUserIdQuery
+        {
+            PassengerId = passengerId
+        }, ct);
+        
+        return TypedResults.Ok(result);
+    }
 
     private static async Task<Ok<Guid>> CreateReservationAsync([FromBody] CreateReservationRequest request,
         [FromServices] IMediator mediator, IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
     {
         var userId = authorizedUserProvider.GetCurrentUserId();
+        var geometryFactory = NtsGeometryServices.Instance.CreateGeometryFactory(srid: 4326);
 
         var result = await mediator.Send(new CreateReservationCommand
         {
-            PickupPoint = new Point(request.PickupLongitude, request.PickupLatitude),
-            DropOffPoint = new Point(request.DropOffLongitude, request.DropOffLatitude),
+            PickupPoint = geometryFactory.CreatePoint(new Coordinate(request.PickupLongitude, request.PickupLatitude)),
+            DropOffPoint = geometryFactory.CreatePoint(new Coordinate(request.DropOffLongitude, request.DropOffLatitude)),
             PassengerId = userId,
             RouteId = request.RouteId
         }, ct);

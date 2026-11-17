@@ -4,5 +4,5 @@ public enum RoleNames
 {
     Admin,
     Driver,
-    User
+    Passenger
 }

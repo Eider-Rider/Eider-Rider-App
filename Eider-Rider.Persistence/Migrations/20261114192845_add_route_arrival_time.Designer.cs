@@ -13,8 +13,8 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace Eider_Rider.Persistence.Migrations
 {
     [DbContext(typeof(EiderRiderDbContext))]
-    [Migration("20261103211745_fix_2")]
-    partial class fix_2
+    [Migration("20261114192845_add_route_arrival_time")]
+    partial class add_route_arrival_time
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -118,6 +118,9 @@ namespace Eider_Rider.Persistence.Migrations
                     b.Property<Guid>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid");
+
+                    b.Property<DateTimeOffset>("ArrivalTime")
+                        .HasColumnType("timestamp with time zone");
 
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("timestamp with time zone");

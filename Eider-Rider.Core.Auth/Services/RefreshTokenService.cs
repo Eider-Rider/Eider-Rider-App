@@ -13,18 +13,16 @@ public class RefreshTokenService : IRefreshTokenService
         _context = context;
     }
 
-    public async Task<bool> ValidateRefreshTokenAsync(Guid userId, string refreshToken)
+    public async Task<Guid?> GetUserIdForValidRefreshTokenAsync(string refreshToken)
     {
-        var tokenEntity = await _context.RefreshTokens
-            .Where(x => x.UserId == userId && x.ExpiresAt > DateTime.UtcNow)
+        return await _context.RefreshTokens
+            .Where(x => x.Token == refreshToken && x.ExpiresAt > DateTime.UtcNow)
             .Select(x => new
             {
-                x.Token,
-                x.ExpiresAt
+                x.UserId
             })
             .AsNoTracking()
-            .FirstAsync();
-        
-        return tokenEntity.Token == refreshToken;
+            .Select(x => (Guid?)x.UserId)
+            .SingleOrDefaultAsync();
     }
 }

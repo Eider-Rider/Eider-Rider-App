@@ -22,11 +22,10 @@ public static class UserController
         group.WithTags("Users");
 
         group.MapPost("/login", LoginAsync);
-        group.MapPost("/register/user", RegisterAsUserAsync);
+        group.MapPost("/register/user", RegisterAsPassengerAsync);
         group.MapPost("/register/driver", RegisterAsDriverAsync);
 
-        group.MapPost("/token/refresh", RefreshTokenAsync)
-            .RequireAuthorization(PolicyNames.Authenticated);
+        group.MapPost("/token/refresh", RefreshTokenAsync);
 
         group.MapGet("/", GetUserByIdAsync)
             .RequireAuthorization(PolicyNames.Authenticated);
@@ -46,7 +45,7 @@ public static class UserController
         return TypedResults.Ok(result);
     }
 
-    private static async Task<Ok<TokenDto>> RegisterAsUserAsync([FromBody] RegisterRequest request,
+    private static async Task<Ok<TokenDto>> RegisterAsPassengerAsync([FromBody] RegisterRequest request,
         [FromServices] IMediator mediator, CancellationToken ct)
     {
         var results = await mediator.Send(new RegisterCommand
@@ -54,7 +53,8 @@ public static class UserController
             Email = request.Email,
             Password = request.Password,
             Username = request.Username,
-            Role = RoleNames.User
+            PhoneNumber = request.PhoneNumber,
+            Role = RoleNames.Passenger
         }, ct);
         
         return TypedResults.Ok(results);
@@ -68,6 +68,7 @@ public static class UserController
             Email = request.Email,
             Password = request.Password,
             Username = request.Username,
+            PhoneNumber = request.PhoneNumber,
             Role = RoleNames.Driver
         }, ct);
         

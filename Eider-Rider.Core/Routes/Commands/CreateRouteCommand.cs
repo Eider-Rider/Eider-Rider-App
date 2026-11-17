@@ -13,6 +13,8 @@ public record CreateRouteCommand : IRequest<CreateRouteCommand, Task<Guid>>
     public required Point Start { get; init; }
     public required string EndAddressName { get; init; }
     public required Point End { get; init; }
+    public required DateTimeOffset DepartureTime { get; init; }
+    public required DateTimeOffset ArrivalTime { get; init; }
 }
 
 internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, Task<Guid>>
@@ -41,6 +43,8 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
             Start = request.Start,
             EndAddressName = request.EndAddressName,
             End = request.End,
+            DepartureTime = request.DepartureTime,
+            ArrivalTime = request.ArrivalTime,
             Distance = distance
         };
         

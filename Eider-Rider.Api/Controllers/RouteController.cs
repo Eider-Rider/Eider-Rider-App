@@ -8,6 +8,7 @@ using Eider_Rider.Core.Routes.Results;
 using Eider_Rider.Persistence.Enums;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
+using NetTopologySuite;
 using NetTopologySuite.Geometries;
 
 namespace Eider_Rider.Api.Controllers;
@@ -22,23 +23,64 @@ public static class RouteController
 
         group.MapPost("/create", CreateRouteAsync)
             .RequireAuthorization(PolicyNames.Driver);
+        group.MapPost("/match", GetMatchedRouteAsync)
+            .RequireAuthorization(PolicyNames.Passenger);
 
         group.MapGet("/", GetMyRoutesAsync)
+            .RequireAuthorization(PolicyNames.Driver);
+        
+        group.MapDelete("/cancel/{routeId}", CancelRouteAsync)
             .RequireAuthorization(PolicyNames.Driver);
         
         return endpoints;
     }
 
-    private static async Task<Ok<Guid>> CreateRouteAsync([FromBody] CreateRouteRequest request,
+    private static async Task<NoContent> CancelRouteAsync([FromServices] IMediator mediator,
+        [FromRoute] Guid routeId, CancellationToken ct)
+    {
+        await mediator.Send(new DeleteRouteByIdCommand
+        {
+            RouteId = routeId
+        }, ct);
+
+        return TypedResults.NoContent();
+    }
+
+    private static async Task<Results<Ok<RouteDto>, NoContent>> GetMatchedRouteAsync([FromBody] MatchRouteRequest request, 
         [FromServices] IMediator mediator, CancellationToken ct)
     {
+        var geometryFactory = NtsGeometryServices.Instance.CreateGeometryFactory(srid: 4326);
+        var route = await mediator.Send(new GetMatchedRouteQuery
+        {
+            Start = geometryFactory.CreatePoint(new Coordinate(request.StartLongitude, request.StartLatitude)),
+            End = geometryFactory.CreatePoint(new Coordinate(request.EndLongitude, request.EndLatitude)),
+            SearchRadiusMeters = request.SearchRadiusMeters,
+            ArrivalTime = request.ArrivalTime
+        }, ct);
+
+        if (route is null)
+        {
+            return TypedResults.NoContent();
+        }
+
+        return TypedResults.Ok(route);
+    }
+
+    private static async Task<Ok<Guid>> CreateRouteAsync([FromBody] CreateRouteRequest request,
+        [FromServices] IMediator mediator, [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
+    {
+        var driverId = authorizedUserProvider.GetCurrentUserId();
+        var geometryFactory = NtsGeometryServices.Instance.CreateGeometryFactory(srid: 4326);
+        
         var result = await mediator.Send(new CreateRouteCommand
         {
-            DriverId = request.DriverId,
+            DriverId = driverId,
             StartAddressName = request.StartAddressName,
-            Start = new Point(request.StartLongitude, request.StartLatitude),
+            Start = geometryFactory.CreatePoint(new Coordinate(request.StartLongitude, request.StartLatitude)),
             EndAddressName = request.EndAddressName,
-            End = new Point(request.EndLongitude, request.EndLatitude)
+            End = geometryFactory.CreatePoint(new Coordinate(request.EndLongitude, request.EndLatitude)),
+            DepartureTime = request.DepartureTime,
+            ArrivalTime = request.ArrivalTime
         }, ct);
 
         return TypedResults.Ok(result);

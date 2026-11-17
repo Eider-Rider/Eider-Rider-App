@@ -33,6 +33,8 @@ public class UserSeeder
                 if (userFromDb != null)
                 {
                     await userManager.AddToRoleAsync(userFromDb, "Admin");
+                    await userManager.AddToRoleAsync(userFromDb, "Passenger");
+                    await userManager.AddToRoleAsync(userFromDb, "Driver");
                 }
             }
         }
@@ -57,7 +59,7 @@ public class UserSeeder
                     var userFromDb = await userManager.FindByEmailAsync(user.Email);
                     if (userFromDb != null)
                     {
-                        var role = Random.Shared.Next(2) == 0 ? "Driver" : "User";
+                        var role = Random.Shared.Next(2) == 0 ? "Driver" : "Passenger";
                         await userManager.AddToRoleAsync(userFromDb, role);
                     }
                 }

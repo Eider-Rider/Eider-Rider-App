@@ -30,7 +30,11 @@ internal class GetReservationsByRouteIdQueryHandler : IRequestHandler<GetReserva
                 PickupLatitude = x.PickupPoint.Y,
                 DropOffLongitude = x.DropOffPoint.X,
                 DropOffLatitude = x.DropOffPoint.Y,
-                Status = x.Status
+                Status = x.Status,
+                RouteStartAddressName = x.Route.StartAddressName,
+                RouteEndAddressName = x.Route.EndAddressName,
+                DepartureTime = x.Route.DepartureTime,
+                ArrivalTime = x.Route.ArrivalTime
             })
             .AsNoTracking()
             .ToListAsync(ct);
