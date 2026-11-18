@@ -13,6 +13,7 @@ public class RouteEntity : EntityBase
     public required Point Start { get; init; }
     public required string EndAddressName { get; init; }
     public required Point End { get; init; }
+    public LineString Path { get; set; }
     public double Distance { get; set; }
     public DateTimeOffset ArrivalTime { get; set; }
     public DateTimeOffset DepartureTime { get; set; }

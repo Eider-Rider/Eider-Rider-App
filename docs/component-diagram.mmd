@@ -1,0 +1,31 @@
+flowchart LR
+    httpClient["&lt;&lt;external&gt;&gt;<br/>HTTP client"]
+    api["&lt;&lt;component&gt;&gt;<br/>Eider-Rider.Api"]
+    core["&lt;&lt;component&gt;&gt;<br/>Eider-Rider.Core"]
+    auth["&lt;&lt;component&gt;&gt;<br/>Eider-Rider.Core.Auth"]
+    common["&lt;&lt;component&gt;&gt;<br/>Eider-Rider.Core.Common"]
+    persistence["&lt;&lt;component&gt;&gt;<br/>Eider-Rider.Persistence"]
+    dispatchr["&lt;&lt;external&gt;&gt;<br/>DispatchR mediator"]
+    postgres[("PostgreSQL<br/>PostGIS · pgRouting")]
+
+    iHttp(("HTTP API"))
+    iMediator(("IMediator"))
+    iHandler(("IRequestHandler"))
+    iAuthorizedUser(("IAuthorizedUserProvider"))
+    iToken(("ITokenService<br/>IRefreshTokenService"))
+    iDb(("EiderRiderDbContext"))
+    iIdentity(("ASP.NET Core Identity"))
+    iSpatial(("PostGIS / pgRouting"))
+
+    httpClient --- iHttp --- api
+    api --- iMediator --- dispatchr
+    dispatchr --- iHandler --- core
+    api --- iAuthorizedUser --- common
+    core --- iToken --- auth
+    core --- iDb --- persistence
+    auth --- iIdentity --- persistence
+    persistence --- iSpatial --- postgres
+
+    classDef mono fill:#fff,stroke:#000,color:#000
+    class httpClient,api,core,auth,common,persistence,dispatchr,postgres,iHttp,iMediator,iHandler,iAuthorizedUser,iToken,iDb,iIdentity,iSpatial mono
+    linkStyle default stroke:#000,stroke-width:1px

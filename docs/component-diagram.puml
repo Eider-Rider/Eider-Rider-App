@@ -1,0 +1,73 @@
+@startuml
+title Eider-Rider - Backend Component Diagram
+
+left to right direction
+skinparam componentStyle uml2
+skinparam packageStyle rectangle
+
+component "External HTTP client" as client <<external>>
+
+package "Eider-Rider.Api" {
+    component "ASP.NET Core API\nCars · Reservations · Routes · Users" as api
+    component "JWT authentication\nand authorization" as security
+}
+
+package "Eider-Rider.Core" {
+    component "Command and query handlers\nCars · Reservations · Routes · Users" as handlers
+    component "RouteMatchingService" as routeMatching
+}
+
+package "Eider-Rider.Core.Auth" {
+    component "TokenService\nRefreshTokenService" as auth
+}
+
+package "Eider-Rider.Core.Common" {
+    component "AuthorizedUserProvider\nShared options and exceptions" as common
+}
+
+package "Eider-Rider.Persistence" {
+    component "EiderRiderDbContext\nEF Core · Npgsql" as persistence
+    component "ASP.NET Core Identity\nUsers · Roles · Refresh tokens" as identity
+    component "Domain entities\nCars · Reservations · Routes · Users" as entities
+    component "Migrations and seeding" as databaseSetup
+}
+
+component "DispatchR mediator" as dispatchr <<external>>
+database "PostgreSQL\nPostGIS · pgRouting" as postgres
+
+interface "HTTP REST API" as iRest
+interface "IMediator" as iMediator
+interface "IAuthorizedUserProvider" as iAuthorizedUser
+interface "IRouteMatchingService" as iRouteMatching
+interface "ITokenService" as iToken
+interface "IRefreshTokenService" as iRefreshToken
+
+api - iRest
+dispatchr - iMediator
+common - iAuthorizedUser
+routeMatching - iRouteMatching
+auth - iToken
+auth - iRefreshToken
+
+client ..> iRest : HTTPS / JSON
+security --> api : authenticated request
+api ..> iMediator : sends commands / queries
+api ..> iAuthorizedUser : current user context
+dispatchr --> handlers : dispatches registered handlers
+handlers ..> iRouteMatching : route matching
+handlers ..> iToken : login / registration
+handlers ..> iRefreshToken : refresh tokens
+handlers --> persistence : business data access
+auth --> identity : user operations
+auth --> persistence : refresh-token storage
+identity --> persistence
+persistence --> entities
+databaseSetup --> persistence
+persistence --> postgres : EF Core / Npgsql
+routeMatching --> persistence : spatial queries
+routeMatching --> postgres : PostGIS / pgRouting SQL
+
+note bottom of client
+    Frontend is intentionally omitted.
+end note
+@enduml

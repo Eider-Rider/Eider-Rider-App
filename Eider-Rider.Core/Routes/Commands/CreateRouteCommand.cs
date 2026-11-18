@@ -28,14 +28,14 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
 
     public async Task<Guid> Handle(CreateRouteCommand request, CancellationToken ct)
     {
-        var calculationRequest = new RouteLengthCalculator.RouteLengthCalculationRequest
+        var calculationRequest = new RouteCalculator.RouteLengthCalculationRequest
         {
             Start = request.Start,
             End = request.End
         };
-        
-        var distance = await RouteLengthCalculator.CalculateRouteLength(calculationRequest, ct);
-        
+
+        var calculatedRoute = await RouteCalculator.CalculateRoute(_dbContext, calculationRequest, ct);
+
         var route = new RouteEntity
         {
             DriverId = request.DriverId,
@@ -45,12 +45,13 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
             End = request.End,
             DepartureTime = request.DepartureTime,
             ArrivalTime = request.ArrivalTime,
-            Distance = distance
+            Distance = calculatedRoute.Distance,
+            Path = calculatedRoute.Path
         };
-        
+
         _dbContext.Routes.Add(route);
-        await  _dbContext.SaveChangesAsync(ct);
-            
+        await _dbContext.SaveChangesAsync(ct);
+
         return route.Id;
     }
 }

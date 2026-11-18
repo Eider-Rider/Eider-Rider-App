@@ -11,7 +11,7 @@ public record RouteDto
     public required string EndAddressName { get; init; }
     public required double EndLongitude { get; init; }
     public required double EndLatitude { get; init; }
-    public required double Distance { get; set; }
+    public required double Distance { get; init; }
     public DateTimeOffset DepartureTime { get; init; }
     public DateTimeOffset ArrivalTime { get; init; }
 }

@@ -19,10 +19,13 @@ public static class CarController
         group.WithTags("Cars");
 
         group.MapPost("/create", CreateCarAsync)
+            .RequireAuthorization(PolicyNames.Driver);
+        
+        group.MapPut("/update", UpdateCarAsync)
             .RequireAuthorization(PolicyNames.Driver, PolicyNames.Admin);
 
         group.MapGet("/", GetMyCarAsync)
-            .RequireAuthorization(PolicyNames.Authenticated);
+            .RequireAuthorization(PolicyNames.Driver);
         
         return endpoints;
     }
@@ -56,5 +59,23 @@ public static class CarController
         }, ct);
         
         return TypedResults.Ok(carId);
+    }
+
+    private static async Task<NoContent> UpdateCarAsync([FromBody] UpdateCarRequest request,
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, [FromServices] IMediator mediator, 
+        CancellationToken ct)
+    {
+        var driverId = authorizedUserProvider.GetCurrentUserId();
+        
+        await mediator.Send(new UpdateCarCommand
+        {
+            DriverId = driverId,
+            Name = request.Name,
+            RegistrationNumber = request.RegistrationNumber,
+            FuelConsumption = request.FuelConsumption,
+            Seats = request.Seats,
+        }, ct);
+        
+        return TypedResults.NoContent();
     }
 }

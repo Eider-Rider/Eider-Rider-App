@@ -28,6 +28,8 @@ public static class RouteController
 
         group.MapGet("/", GetMyRoutesAsync)
             .RequireAuthorization(PolicyNames.Driver);
+        group.MapGet("/path", GetRoutePathAsync)
+            .RequireAuthorization(PolicyNames.Driver);
         
         group.MapDelete("/cancel/{routeId}", CancelRouteAsync)
             .RequireAuthorization(PolicyNames.Driver);
@@ -97,5 +99,17 @@ public static class RouteController
         }, ct);
 
         return TypedResults.Ok(routes);
+    }
+    
+    private static async Task<Ok<double[][]>> GetRoutePathAsync(
+        [FromHeader] Guid routeId, [FromServices] IMediator mediator, 
+        CancellationToken ct)
+    {
+        var path = await mediator.Send(new GetRoutePathQuery
+        {
+            RouteId = routeId
+        }, ct);
+
+        return TypedResults.Ok(path);
     }
 }

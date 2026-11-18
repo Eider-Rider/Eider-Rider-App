@@ -63,6 +63,12 @@ public class RouteSeeder
                 DriverId = driverId,
                 CreatedById = driverId,
                 DepartureTime = departureTime,
+                Path = geometryFactory.CreateLineString(new[]
+                {
+                    new Coordinate(startLocation.Longitude, startLocation.Latitude),
+                    new Coordinate(endLocation.Longitude, endLocation.Latitude)
+                }),
+                Distance = 0.0,
                 ArrivalTime = departureTime.AddHours(1)
             });
         }

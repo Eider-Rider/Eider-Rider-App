@@ -142,6 +142,10 @@ namespace Eider_Rider.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<LineString>("Path")
+                        .IsRequired()
+                        .HasColumnType("geometry");
+
                     b.Property<Point>("Start")
                         .IsRequired()
                         .HasColumnType("geometry");

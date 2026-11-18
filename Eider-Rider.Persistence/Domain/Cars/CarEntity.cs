@@ -10,9 +10,9 @@ public class CarEntity : EntityBase
     public Guid Id { get; init; }
     // Make and model:
     public required string Name { get; set; }
-    public required int Seats { get; init; }
-    public required decimal FuelConsumption { get; init; }
-    public required string RegistrationNumber { get; init; }
+    public required int Seats { get; set; }
+    public required decimal FuelConsumption { get; set; }
+    public required string RegistrationNumber { get; set; }
     public required Guid DriverId { get; init; }
     public UserEntity Driver { get; init; }
 }

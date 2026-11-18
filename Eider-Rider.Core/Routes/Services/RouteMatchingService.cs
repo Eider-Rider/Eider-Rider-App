@@ -89,7 +89,7 @@ public class RouteMatchingService : IRouteMatchingService
                          (SELECT start_vid FROM q),
                          (SELECT array_agg(DISTINCT route_start_vid) FROM candidates
                           WHERE route_start_vid <> (SELECT start_vid FROM q)),
-                         directed := true)
+                         directed := false)
                      UNION ALL
                      SELECT start_vid, 0::double precision
                      FROM q
@@ -104,7 +104,7 @@ public class RouteMatchingService : IRouteMatchingService
                          (SELECT array_agg(DISTINCT route_end_vid) FROM candidates
                           WHERE route_end_vid <> (SELECT end_vid FROM q)),
                          (SELECT end_vid FROM q),
-                         directed := true)
+                         directed := false)
                      UNION ALL
                      SELECT end_vid, 0::double precision
                      FROM q
