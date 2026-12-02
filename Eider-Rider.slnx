@@ -7,4 +7,5 @@
   <Project Path="Eider-Rider.Core.Common/Eider-Rider.Core.Common.csproj" />
   <Project Path="Eider-Rider.Core/Eider-Rider.Core.csproj" />
   <Project Path="Eider-Rider.Persistence/Eider-Rider.Persistence.csproj" />
+  <Project Path="Eider-Rider.Tests/Eider-Rider.Tests.csproj" />
 </Solution>

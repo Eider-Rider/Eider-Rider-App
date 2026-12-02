@@ -43,3 +43,16 @@ Jeśli pgrouting wykazuje błędy trzeba upewnić się‚ że wersja jest prawid
 ALTER EXTENSION pgrouting UPDATE TO '4.0.1';
 SELECT pgr_version();
 ```
+
+## Testy backendu
+
+Testy jednostkowe i integracyjne można uruchomić z katalogu głównego repozytorium:
+
+```
+dotnet test Eider-Rider.slnx
+```
+
+Testy integracyjne API korzystają z osobnego hosta testowego i bazy EF Core InMemory dla
+każdego testu. Host konfiguruje endpointy i uwierzytelnianie niezależnie od `Program.cs`;
+testy nie weryfikują konfiguracji startowej aplikacji, zapytań PostGIS/pgRouting ani
+zachowania relacyjnej bazy danych. Nie wymagają PostgreSQL ani danych produkcyjnych.

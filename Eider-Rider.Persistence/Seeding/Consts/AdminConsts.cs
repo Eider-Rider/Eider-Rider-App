@@ -1,4 +1,4 @@
-namespace Eider_Rider.Persistence.Consts;
+namespace Eider_Rider.Persistence.Seeding.Consts;
 
 public class AdminConsts
 {

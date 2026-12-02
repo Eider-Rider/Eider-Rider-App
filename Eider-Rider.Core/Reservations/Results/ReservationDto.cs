@@ -15,4 +15,5 @@ public class ReservationDto
     public required string RouteEndAddressName { get; init; }
     public required DateTimeOffset DepartureTime { get; init; }
     public required DateTimeOffset ArrivalTime { get; init; }
+    public string? DriverPhoneNumber { get; init; }
 }

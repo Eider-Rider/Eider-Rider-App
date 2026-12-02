@@ -1,6 +1,7 @@
 using DispatchR.Abstractions.Send;
 using Eider_Rider.Core.Reservations.Results;
 using Eider_Rider.Persistence;
+using Eider_Rider.Persistence.Enums;
 using Microsoft.EntityFrameworkCore;
 
 namespace Eider_Rider.Core.Reservations.Queries;
@@ -34,7 +35,8 @@ internal class GetReservationsByUserIdQueryHandler : IRequestHandler<GetReservat
                 RouteStartAddressName = x.Route.StartAddressName,
                 RouteEndAddressName = x.Route.EndAddressName,
                 DepartureTime = x.Route.DepartureTime,
-                ArrivalTime = x.Route.ArrivalTime
+                ArrivalTime = x.Route.ArrivalTime,
+                DriverPhoneNumber = x.Status == ReservationStatus.Accepted ? x.Route.Driver.PhoneNumber : null
             })
             .AsNoTracking()
             .OrderByDescending(x => x.DepartureTime)

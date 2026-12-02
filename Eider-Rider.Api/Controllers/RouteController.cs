@@ -37,15 +37,16 @@ public static class RouteController
         return endpoints;
     }
 
-    private static async Task<NoContent> CancelRouteAsync([FromServices] IMediator mediator,
-        [FromRoute] Guid routeId, CancellationToken ct)
+    private static async Task<Results<NoContent, NotFound>> CancelRouteAsync([FromServices] IMediator mediator,
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, [FromRoute] Guid routeId, CancellationToken ct)
     {
-        await mediator.Send(new DeleteRouteByIdCommand
+        var deleted = await mediator.Send(new DeleteRouteByIdCommand
         {
-            RouteId = routeId
+            RouteId = routeId,
+            DriverId = authorizedUserProvider.GetCurrentUserId()
         }, ct);
 
-        return TypedResults.NoContent();
+        return deleted ? TypedResults.NoContent() : TypedResults.NotFound();
     }
 
     private static async Task<Results<Ok<RouteDto>, NoContent>> GetMatchedRouteAsync([FromBody] MatchRouteRequest request, 
@@ -101,15 +102,16 @@ public static class RouteController
         return TypedResults.Ok(routes);
     }
     
-    private static async Task<Ok<double[][]>> GetRoutePathAsync(
-        [FromHeader] Guid routeId, [FromServices] IMediator mediator, 
-        CancellationToken ct)
+    private static async Task<Results<Ok<double[][]>, NotFound>> GetRoutePathAsync(
+        [FromHeader] Guid routeId, [FromServices] IMediator mediator,
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
     {
         var path = await mediator.Send(new GetRoutePathQuery
         {
-            RouteId = routeId
+            RouteId = routeId,
+            DriverId = authorizedUserProvider.GetCurrentUserId()
         }, ct);
 
-        return TypedResults.Ok(path);
+        return path is null ? TypedResults.NotFound() : TypedResults.Ok(path);
     }
 }

@@ -28,20 +28,22 @@ public static class ReservationController
         group.MapPost("/create", CreateReservationAsync)
             .RequireAuthorization(PolicyNames.Passenger);
         group.MapPost("/update", UpdateReservationAsync)
-            .RequireAuthorization(PolicyNames.Passenger, PolicyNames.Driver);
+            .RequireAuthorization(PolicyNames.Driver);
         
         group.MapDelete("/delete/{reservationId:Guid}", DeleteReservationAsync)
-            .RequireAuthorization(PolicyNames.Passenger, PolicyNames.Admin);
+            .RequireAuthorization(PolicyNames.Passenger);
         
         return endpoints;
     }
     
     private static async Task<Ok<IEnumerable<ReservationDto>>> GetReservationByRouteIdAsync([FromRoute] Guid routeId,
-        [FromServices] IMediator mediator, CancellationToken ct)
+        [FromServices] IMediator mediator, [FromServices] IAuthorizedUserProvider authorizedUserProvider,
+        CancellationToken ct)
     {
         var result = await mediator.Send(new GetReservationsByRouteIdQuery
         {
-            RouteId = routeId
+            RouteId = routeId,
+            DriverId = authorizedUserProvider.GetCurrentUserId()
         }, ct);
         
         return TypedResults.Ok(result);
@@ -78,26 +80,43 @@ public static class ReservationController
         return TypedResults.Ok(result);
     }
 
-    private static async Task<NoContent> UpdateReservationAsync([FromBody] UpdateReservationRequest request,
-        [FromServices] IMediator mediator, CancellationToken ct)
+    private static async Task<Results<NoContent, NotFound, Conflict<string>, BadRequest<string>>> UpdateReservationAsync(
+        [FromBody] UpdateReservationRequest request, [FromServices] IMediator mediator,
+        [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
     {
-        await mediator.Send(new UpdateReservationCommand
+        if (!Enum.IsDefined(request.Status))
+        {
+            return TypedResults.BadRequest("Invalid reservation status.");
+        }
+
+        var geometryFactory = NtsGeometryServices.Instance.CreateGeometryFactory(srid: 4326);
+        var result = await mediator.Send(new UpdateReservationCommand
         {
             ReservationId = request.ReservationId,
+            DriverId = authorizedUserProvider.GetCurrentUserId(),
             Status = request.Status,
-            PickupPoint = new Point(request.PickupLongitude, request.PickupLatitude),
-            DropOffPoint = new Point(request.DropOffLongitude, request.DropOffLatitude)
+            PickupPoint = geometryFactory.CreatePoint(new Coordinate(request.PickupLongitude, request.PickupLatitude)),
+            DropOffPoint = geometryFactory.CreatePoint(new Coordinate(request.DropOffLongitude, request.DropOffLatitude))
         }, ct);
-        
-        return TypedResults.NoContent();
+
+        return result switch
+        {
+            UpdateReservationResult.Updated => TypedResults.NoContent(),
+            UpdateReservationResult.NotFound => TypedResults.NotFound(),
+            UpdateReservationResult.CarNotFound => TypedResults.Conflict("Add a car before accepting reservations."),
+            UpdateReservationResult.NoSeatsAvailable => TypedResults.Conflict("There are no seats left for this route."),
+            _ => throw new InvalidOperationException($"Unexpected reservation update result: {result}")
+        };
     }
     
     private static async Task<NoContent> DeleteReservationAsync([FromRoute] Guid reservationId,
-        [FromServices] IMediator mediator, CancellationToken ct)
+        [FromServices] IMediator mediator, [FromServices] IAuthorizedUserProvider authorizedUserProvider,
+        HttpContext httpContext, CancellationToken ct)
     {
         await mediator.Send(new DeleteReservationByIdCommand
         {
-            ReservationId = reservationId
+            ReservationId = reservationId,
+            PassengerId = httpContext.User.IsInRole(PolicyNames.Admin) ? null : authorizedUserProvider.GetCurrentUserId()
         }, ct);
         
         return TypedResults.NoContent();

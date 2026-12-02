@@ -1,22 +1,29 @@
 using DispatchR.Abstractions.Send;
-using Eider_Rider.Core.Common.Exceptions;
 using Eider_Rider.Persistence;
-using Eider_Rider.Persistence.Domain.Reservations;
 using Eider_Rider.Persistence.Enums;
 using Microsoft.EntityFrameworkCore;
 using NetTopologySuite.Geometries;
 
 namespace Eider_Rider.Core.Reservations.Commands;
 
-public record UpdateReservationCommand : IRequest<UpdateReservationCommand, Task>
+public enum UpdateReservationResult
+{
+    Updated,
+    NotFound,
+    CarNotFound,
+    NoSeatsAvailable
+}
+
+public record UpdateReservationCommand : IRequest<UpdateReservationCommand, Task<UpdateReservationResult>>
 {
     public required Guid ReservationId { get; init; }
+    public required Guid DriverId { get; init; }
     public required ReservationStatus Status { get; init; }
     public required Point PickupPoint { get; init; }
     public required Point DropOffPoint { get; init; }
 }
 
-internal class UpdateReservationCommandHandler : IRequestHandler<UpdateReservationCommand, Task>
+internal class UpdateReservationCommandHandler : IRequestHandler<UpdateReservationCommand, Task<UpdateReservationResult>>
 {
     private readonly EiderRiderDbContext _dbContext;
 
@@ -25,22 +32,26 @@ internal class UpdateReservationCommandHandler : IRequestHandler<UpdateReservati
         _dbContext = dbContext;
     }
 
-    public async Task Handle(UpdateReservationCommand request, CancellationToken ct)
+    public async Task<UpdateReservationResult> Handle(UpdateReservationCommand request, CancellationToken ct)
     {
         var reservation = await _dbContext.Reservations
             .Include(x => x.Route)
                 .ThenInclude(x => x.Driver)
                     .ThenInclude(x => x.Car)
-            .FirstOrDefaultAsync(x => x.Id == request.ReservationId, ct);
+            .FirstOrDefaultAsync(x => x.Id == request.ReservationId && x.Route.DriverId == request.DriverId, ct);
 
         if (reservation is null)
         {
-            throw new EntityNotFoundException("Reservation not found for ID: " + request.ReservationId);
+            return UpdateReservationResult.NotFound;
         }
 
-        if (request.Status == ReservationStatus.Accepted)
+        if (request.Status == ReservationStatus.Accepted && reservation.Status != ReservationStatus.Accepted)
         {
             var car = reservation.Route.Driver.Car;
+            if (car is null)
+            {
+                return UpdateReservationResult.CarNotFound;
+            }
 
             var acceptedReservations = await _dbContext.Reservations
                 .CountAsync(x => x.RouteId == reservation.RouteId
@@ -49,7 +60,7 @@ internal class UpdateReservationCommandHandler : IRequestHandler<UpdateReservati
 
             if (acceptedReservations >= car.Seats)
             {
-                throw new InvalidOperationException("There are no seats left for this route.");
+                return UpdateReservationResult.NoSeatsAvailable;
             }
         }
         
@@ -58,5 +69,6 @@ internal class UpdateReservationCommandHandler : IRequestHandler<UpdateReservati
         reservation.DropOffPoint = request.DropOffPoint;
         
         await _dbContext.SaveChangesAsync(ct);
+        return UpdateReservationResult.Updated;
     }
 }

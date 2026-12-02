@@ -19,7 +19,7 @@ public static class RouteCalculator
         public required LineString Path { get; init; }
     }
 
-    internal static async Task<CalculatedRoute> CalculateRoute(
+    internal static async Task<CalculatedRoute> CalculateRouteAsync(
         EiderRiderDbContext dbContext,
         RouteLengthCalculationRequest request,
         CancellationToken ct)
@@ -62,7 +62,7 @@ public static class RouteCalculator
                                      FROM public.ds_2po_4pgr',
                                     endpoints.start_vid,
                                     endpoints.end_vid,
-                                    directed := false
+                                    directed := true
                                 ) AS path
                                 JOIN public.ds_2po_4pgr AS road ON road.id = path.edge
                             ),

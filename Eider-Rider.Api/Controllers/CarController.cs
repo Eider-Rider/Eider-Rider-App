@@ -22,7 +22,7 @@ public static class CarController
             .RequireAuthorization(PolicyNames.Driver);
         
         group.MapPut("/update", UpdateCarAsync)
-            .RequireAuthorization(PolicyNames.Driver, PolicyNames.Admin);
+            .RequireAuthorization(PolicyNames.Driver);
 
         group.MapGet("/", GetMyCarAsync)
             .RequireAuthorization(PolicyNames.Driver);
@@ -30,7 +30,7 @@ public static class CarController
         return endpoints;
     }
 
-    private static async Task<Ok<CarDto>> GetMyCarAsync([FromServices] IMediator mediator,
+    private static async Task<Results<Ok<CarDto>, NotFound>> GetMyCarAsync([FromServices] IMediator mediator,
         [FromServices] IAuthorizedUserProvider authorizedUserProvider, CancellationToken ct)
     {
         var driverId = authorizedUserProvider.GetCurrentUserId();
@@ -40,7 +40,7 @@ public static class CarController
             DriverId = driverId,
         }, ct);
 
-        return TypedResults.Ok(car);
+        return car is null ? TypedResults.NotFound() : TypedResults.Ok(car);
     }
 
     private static async Task<Ok<Guid>> CreateCarAsync([FromBody] CreateCarRequest request, 

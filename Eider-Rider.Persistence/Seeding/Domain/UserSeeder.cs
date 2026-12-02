@@ -1,5 +1,4 @@
 using Bogus;
-using Eider_Rider.Persistence.Consts;
 using Eider_Rider.Persistence.Domain.Users;
 using Eider_Rider.Persistence.Enums;
 using Eider_Rider.Persistence.Seeding.Consts;
@@ -23,6 +22,7 @@ public class UserSeeder
                 UserName = AdminConsts.AdminUserName,
                 Email = AdminConsts.AdminEmail,
                 EmailConfirmed = true,
+                PhoneNumber = "111222333"
             };
             
             var result = await userManager.CreateAsync(admin, AdminConsts.AdminPassword);

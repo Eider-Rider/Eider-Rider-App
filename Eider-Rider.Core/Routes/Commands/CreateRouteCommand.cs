@@ -34,7 +34,7 @@ internal class CreateRouteCommandHandler : IRequestHandler<CreateRouteCommand, T
             End = request.End
         };
 
-        var calculatedRoute = await RouteCalculator.CalculateRoute(_dbContext, calculationRequest, ct);
+        var calculatedRoute = await RouteCalculator.CalculateRouteAsync(_dbContext, calculationRequest, ct);
 
         var route = new RouteEntity
         {

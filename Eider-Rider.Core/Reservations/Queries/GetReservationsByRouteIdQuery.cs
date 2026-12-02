@@ -8,6 +8,7 @@ namespace Eider_Rider.Core.Reservations.Queries;
 public record GetReservationsByRouteIdQuery : IRequest<GetReservationsByRouteIdQuery, Task<IEnumerable<ReservationDto>>>
 {
     public required Guid RouteId { get; init; }
+    public required Guid DriverId { get; init; }
 }
 
 internal class GetReservationsByRouteIdQueryHandler : IRequestHandler<GetReservationsByRouteIdQuery, Task<IEnumerable<ReservationDto>>>
@@ -22,7 +23,7 @@ internal class GetReservationsByRouteIdQueryHandler : IRequestHandler<GetReserva
     public async Task<IEnumerable<ReservationDto>> Handle(GetReservationsByRouteIdQuery request, CancellationToken ct)
     {
         return await _dbContext.Reservations
-            .Where(x => x.RouteId == request.RouteId)
+            .Where(x => x.RouteId == request.RouteId && x.Route.DriverId == request.DriverId)
             .Select(x => new ReservationDto
             {
                 ReservationId = x.Id,

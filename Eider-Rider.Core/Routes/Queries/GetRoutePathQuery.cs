@@ -5,12 +5,13 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Eider_Rider.Core.Routes.Queries;
 
-public record GetRoutePathQuery : IRequest<GetRoutePathQuery, Task<double[][]>>
+public record GetRoutePathQuery : IRequest<GetRoutePathQuery, Task<double[][]?>>
 {
     public required Guid RouteId { get; init; }
+    public required Guid DriverId { get; init; }
 }
 
-internal class GetRoutePathQueryHandler : IRequestHandler<GetRoutePathQuery, Task<double[][]>>
+internal class GetRoutePathQueryHandler : IRequestHandler<GetRoutePathQuery, Task<double[][]?>>
 {
     private readonly EiderRiderDbContext _context;
 
@@ -19,11 +20,11 @@ internal class GetRoutePathQueryHandler : IRequestHandler<GetRoutePathQuery, Tas
         _context = context;
     }
 
-    public async Task<double[][]> Handle(GetRoutePathQuery request, CancellationToken ct)
+    public async Task<double[][]?> Handle(GetRoutePathQuery request, CancellationToken ct)
     {
         var route = await _context.Routes
             .AsNoTracking()
-            .Where(x => x.Id == request.RouteId)
+            .Where(x => x.Id == request.RouteId && x.DriverId == request.DriverId)
             .Select(x => new { x.Path })
             .FirstOrDefaultAsync(ct);
 
